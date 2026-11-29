@@ -106,17 +106,17 @@ And here's the important warning: don't just swap 'Line up' for \(g\). Line up i
 
 \section*{7 · Person 3 — conditional probabilities 条件概率（~2.5 min）}
 
-\textbf{EN:} “Why can we split it into a product? Because the earlier Line-ups depend only on \(s_1\) and \(s_2\). Given the state, those signals are independent of Person 3's \(b\). So \(b\) is conditionally independent of the two Line-ups: the probability of \((\mathrm{LU},\mathrm{LU},b)\) equals the probability of \((\mathrm{LU},\mathrm{LU})\) times the probability of \(b\).\par
+\textbf{EN:} “Split it one person at a time: the probability of \((\mathrm{LU},\mathrm{LU},b)\) given the state equals \(\Pr(\mathrm{LU}_1\mid\text{state})\) times \(\Pr(\mathrm{LU}_2\mid\text{state},\mathrm{LU}_1)\) times \(\Pr(b\mid\text{state},\mathrm{LU}_1,\mathrm{LU}_2)\). The earlier Line-ups depend only on \(s_1\) and \(s_2\). Given the state, those signals are independent of Person 3's \(b\), so the last factor is just the probability of \(b\) given the state.\par
 
-Under \(G\): Person 1 lines up only if \(s_1=g\), probability 0.7. Given that, Person 2 lines up for sure if \(s_2=g\) — probability 0.7 — or with probability one half if \(s_2=b\) — probability 0.3. So we get \(0.7(0.7+0.3\cdot\tfrac12)=0.595\). Multiply by the probability of \(b\) given \(G\), which is 0.3, and we get \(0.1785\).\par
+Under \(G\), three layers. Person 1 lines up only if \(s_1=g\), so \(\Pr(\mathrm{LU}_1\mid G)=0.7\). Given that, Person 2 lines up for sure if \(s_2=g\) — probability 0.7 — or with probability one half if \(s_2=b\) — probability 0.3. So \(\Pr(\mathrm{LU}_2\mid G,\mathrm{LU}_1)=0.7+0.3\cdot\tfrac12=0.85\). Person 3's \(b\) does not depend on those Line-ups once we know \(G\), so \(\Pr(b\mid G,\mathrm{LU}_1,\mathrm{LU}_2)=0.3\). Multiply: \(0.7\cdot 0.85\cdot 0.3=0.1785\).\par
 
-Under \(B\): same logic, with the probabilities flipped. Person 1 lines up only if \(s_1=g\), probability 0.3. Person 2 lines up for sure if \(s_2=g\) — 0.3 — or half the time if \(s_2=b\) — 0.7. That gives \(0.195\). Multiply by the probability of \(b\) given \(B\), which is 0.7, and we get \(0.1365\).”\par
+Under \(B\): same three layers, with the probabilities flipped. \(\Pr(\mathrm{LU}_1\mid B)=0.3\). \(\Pr(\mathrm{LU}_2\mid B,\mathrm{LU}_1)=0.3+0.7\cdot\tfrac12=0.65\). \(\Pr(b\mid B,\mathrm{LU}_1,\mathrm{LU}_2)=0.7\). Multiply: \(0.3\cdot 0.65\cdot 0.7=0.1365\).”\par
 
 \textbf{中：} 「为什么可以拆成两个概率相乘？因为前面两个人排不排队，只取决于 \(s_1\) 和 \(s_2\)。给定状态之后，这两个信号与第三个人的 \(b\) 彼此独立，所以 \(b\) 与“两人排队”这一事件条件独立：联合概率等于“两人排队”的概率乘上 \(b\) 的概率。\par
 
-在 \(G\) 之下：第一个人只有拿到 \(s_1=g\) 才会排，概率是 \(0.7\)。在这个前提下，第二个人拿到 \(s_2=g\)（概率 \(0.7\)）一定会排；拿到 \(s_2=b\)（概率 \(0.3\)）则以一半概率排。合起来是 \(0.7(0.7+0.3\cdot\tfrac12)=0.595\)，再乘上 \(\Pr(b\mid G)=0.3\)，得到 \(0.1785\)。\par
+在 \(G\) 之下，拆成三层。第一个人只有拿到 \(s_1=g\) 才会排，所以 \(\Pr(\mathrm{LU}_1\mid G)=0.7\)。在这个前提下，第二个人拿到 \(s_2=g\)（概率 \(0.7\)）一定会排；拿到 \(s_2=b\)（概率 \(0.3\)）则以一半概率排，所以 \(\Pr(\mathrm{LU}_2\mid G,\mathrm{LU}_1)=0.7+0.3\cdot\tfrac12=0.85\)。一旦知道是 \(G\)，第三个人的 \(b\) 就不再依赖前面两次排队，所以 \(\Pr(b\mid G,\mathrm{LU}_1,\mathrm{LU}_2)=0.3\)。相乘：\(0.7\cdot 0.85\cdot 0.3=0.1785\)。\par
 
-在 \(B\) 之下：逻辑一样，只是信号概率对调——第一个人只有 \(s_1=g\) 才排（概率 \(0.3\)）；第二个人 \(s_2=g\)（\(0.3\)）必排、\(s_2=b\)（\(0.7\)）则以一半概率排。算出来是 \(0.195\)，乘上 \(\Pr(b\mid B)=0.7\)，得到 \(0.1365\)。」\par
+在 \(B\) 之下，同样三层，只是概率对调。\(\Pr(\mathrm{LU}_1\mid B)=0.3\)。\(\Pr(\mathrm{LU}_2\mid B,\mathrm{LU}_1)=0.3+0.7\cdot\tfrac12=0.65\)。\(\Pr(b\mid B,\mathrm{LU}_1,\mathrm{LU}_2)=0.7\)。相乘：\(0.3\cdot 0.65\cdot 0.7=0.1365\)。」\par
 
 \vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
 

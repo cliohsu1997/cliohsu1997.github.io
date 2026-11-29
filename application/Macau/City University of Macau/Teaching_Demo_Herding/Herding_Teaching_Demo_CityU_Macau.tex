@@ -53,6 +53,13 @@
 \end{frame}
 
 %--------------------------------------------------
+\begin{frame}{Sequential vs simultaneous}
+\begin{center}
+\includegraphics[width=0.78\textwidth]{friends_whisper.jpg}
+\end{center}
+\end{frame}
+
+%--------------------------------------------------
 \begin{frame}{Where do we see herding?}
 \begin{itemize}
   \item \textbf{Margaret's egg tarts.} A long queue at a shop many people say is too sweet. The first people may have lined up with no real reason; everyone after sees the line and joins.
@@ -75,6 +82,10 @@
   \Pr(g\mid B)&=0.3,&
   \Pr(b\mid B)&=0.7.
   \end{aligned}
+  \]
+  \item \textbf{Definition.} $A$ and $B$ are conditionally independent given the state if
+  \[
+  \Pr(A,B\mid \text{state})=\Pr(A\mid \text{state})\,\Pr(B\mid \text{state}).
   \]
   \item \textbf{Action}: \textbf{Line up} or \textbf{Drop}.
   \item \textbf{Break-even}: Line up if $\Pr(G\mid \text{info}) > \tfrac12$; Drop if $< \tfrac12$; if $= \tfrac12$, choose each with probability $\tfrac12$.
@@ -163,11 +174,19 @@
   \]
   \item Under $G$:
   \[
+  \begin{aligned}
   \Pr(\mathrm{LU},\mathrm{LU},b\mid G)
-  =
-  \bigl[0.7\bigl(0.7+0.3\cdot\tfrac12\bigr)\bigr]\cdot 0.3
+  &=
+  \Pr(\mathrm{LU}_1\mid G)
+  \cdot
+  \Pr(\mathrm{LU}_2\mid G,\mathrm{LU}_1)
+  \cdot
+  \Pr(b\mid G,\mathrm{LU}_1,\mathrm{LU}_2)\\
+  &=
+  0.7\cdot\bigl(0.7+0.3\cdot\tfrac12\bigr)\cdot 0.3
   =
   0.1785.
+  \end{aligned}
   \]
   \item Under $B$:
   \[
