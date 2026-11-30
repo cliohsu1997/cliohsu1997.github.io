@@ -45,5 +45,8 @@ The notice does not publish a file checklist. It says to enter true personal inf
 
 The application is portal-only, not an email packet. The job-market paper in `Working_Papers/` is the full PDF.
 
+## Status
+Application list: Complete.
+
 ## Recommendation letters
 The university notice does not ask writers to email letters. No row in `recommendation_letters_to_send`.
