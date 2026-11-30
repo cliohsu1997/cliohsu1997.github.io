@@ -7,25 +7,33 @@ Key terms / 关键术语：**\(G/B\)** = true state 真实状态（好吃/不好
 
 ## 1 · Opening 开场 · 第1页
 
-大家好，我是香港科技大学的徐可振。今天想跟大家聊一个咱们都经历过、但可能没细想过的事儿，就是从众，也叫羊群效应。简单说就是，当你不太确定、或者信息不够的时候，很容易跟着前面的人做一样的决定。这里有个很关键的假设：你能看见前人的选择，所以你会默认他们掌握了某些你不知道的信息，然后把自己的判断和这些信息混在一起，做决定。那为什么强调是一个一个按顺序来，而不是大家一起投票呢？我举个闺蜜的例子。
+大家好，我是香港科技大学的徐可正。今天想跟大家聊一个现象：从众，也叫羊群效应。每个人一定都经历过，但可能没有仔细想过。羊群效应指的是，人在不确定、或者信息不够的时候，会倾向于跟着前人做一样的决定。
 
-假设你朋友谈恋爱，问你们几个：这个男人值不值得嫁。要是他挨个问，闺蜜A说好，这个男人真大方，出去吃饭都是他付钱；闺蜜B说这个男人好，每次你出门回来他都会去机场接你。到你这边，就算你上个礼拜才看见那个男的在你不在的时候跟别的女生牵手逛街，你可能也会想：哎呀是不是我看错了，这是不是他妹妹啊？前面两个人都说好，那大概率这个男的是好的，可能是我看错了吧，那我就说好咯。结果他一听，觉得这个男人可以嫁了。可要是他单独私信你们，问你们这个男的怎么样，你看不到别人怎么说，那你看到这个男的跟别人牵手，就会直接讲出来：“他前两天还跟别的女人牵手逛街呢。”这时候信息才能真正被汇总起来。所以这个例子的意思是：当人们一个一个做决定的时候，前面的人做的决定会影响后面的人对这件事的看法，真实的信息可能会被掩盖住；而让人们同时做决定，反而更能让大家把各自的信息整合好，也就是所谓的群众的智慧。
+这里有一个很重要的点。你看得到前面的人做了什么决定，于是从他们的决定里推断，他们手里有什么样的信息。你会把这些推断出来的信息，和自己独有的、私人的信息合在一起，再做决定。你做出的决定，后面的人也能看见，他们又会用它来推断你手里有什么样的信息。
+
+从众这个词听起来不太好。它好像是说，前面的人做错了，你就跟在后面，做了同样的错事，没有去纠正他们。可我们也会听到另一个词，叫群众的智慧。同样是大家一起做决定，为什么一个会得出比较不好的结果，叫从众，另一个却叫群众的智慧？接下来我用一个例子说明：差别在于，一个是让大家同时做决定，一个是让大家一个一个做决定。
+
+现在假设你的朋友 Alice 最近刚谈恋爱，她开始问你和另外两个闺蜜：她应不应该嫁。闺蜜 A 说，当然应该嫁，这个男的高富帅，每次出去吃饭都是他请客，吃饭的时候还会帮你倒茶，多贴心。第二个闺蜜说，当然应该嫁，你每次出远门，他都会在机场等你两个小时来接机。现在轮到你了。你听到前面两个姐妹都给了这么好的反馈。这时候，就算你上个礼拜看见这个男的跟别的女生牵手逛街，你也可能想：那是不是他妹妹？于是你也给了一个好的反馈。Alice 收到三个好的反馈，眼睛冒星星，觉得这是千年不遇的好男人，绝对应该嫁。
+
+同样的情形，如果 Alice 一个一个私下问你们，结果可能完全不同。为什么呢？因为你的回答不会被前面两个人的话影响。她先问前面两个闺蜜，她们当然说，这是一个非常好的男人。轮到你的时候，你没有听到她们的建议，所以你大概率会把这个男的跟别的女生逛街这件事，原原本本地告诉 Alice。在这种情况下，Alice 大概率可以避开这个雷。
+
+我想用这个例子说明：群众的智慧，通常发生在大家同时做决定的时候；如果决定是一个一个接着来的，就更可能发生所谓的从众。
 
 ---
 
 ## 2 · Examples 例子 · 第2页
 
-同样的事，其实一直在我们身边发生。我举几个例子。
+同样的事情，其实每天都在我们身边发生。
 
-第一个，玛嘉烈蛋挞就在新马路旁边的小巷子里，门口永远排着长队。看起来跟肯德基没什么分别，可能肯德基里面还有麻薯。我还是狠下心排了二十分钟。一吃，还不如肯德基。问题就来了：我明明觉得它不咋地，为什么还排队？因为前面的人一直在排，我从他们的行为里推断出这个蛋挞很好吃。这个信号压过了我自己的判断，所以我跟着排了。
+第一个，玛嘉烈蛋挞是澳门一家非常有名的蛋挞，就在新马路旁边的小巷子里，门口永远排着很长的队。我有一次经过，从橱窗里看，这些蛋挞跟肯德基的好像也没什么差别，肯德基里面还有麻薯，说不定更好吃。但我还是狠下心排了二十分钟。一吃，非常一般，可能比肯德基还油。我明明觉得一般，为什么还要去排队？因为我看到前面已经排了大概二三十个人。我从他们的行为里推断，这个蛋挞很好吃。这个信号压过了我自己的判断，所以我跟着排了。
 
-第二个，英伟达前阵子那波暴跌，起因是一条传言，说老黄的“小三”是间谍。AI需求、财报、业绩指引，这些基本面基本都没动。可第一批人一卖，价格一跌，后面的人就开始犯嘀咕：是不是有人知道什么我不知道的？这个念头一旦压过自己的判断，他也跟着卖。每多一波卖出，价格就再低一点。这个下跌的趋势就不断地强化自己。
+第二个，英伟达前阵子那波暴跌。我希望大家都躲过了，但我没有躲过。传言是说，老黄的小三黄乐是间谍。可你想想，当你卖的时候，AI 的需求、财报、业绩指引，这些有变吗？好像没有。那你为什么卖呢？可能是第一批人先卖了，价格一跌。你看到价格跌，心里就慌：其他人是不是知道什么我不知道的事？或者，我是不是低估了黄仁勋离职对英伟达的影响？于是你也跟着卖。你一旦卖，价格就跌得更多。后面的人看到价格跌得更多，就更心慌，也跟着卖。这个下跌的趋势就不断地强化自己。
 
-第三个，银行挤兑。你听到一个传言，说某家银行要出事，你未必信。可你走到分行门口，看见一长队人在取钱，你也会想：他们是不是知道点什么？于是你也去排。每多一个人取钱，队伍看起来就更吓人，后面的人就更不敢不取。哪怕一开始的传言是假的，挤兑本身也可能把银行拖垮。
+第三个，银行挤兑。你听到一个传言，说某家银行要破产了。你可能不信。可你走到银行门口，看见一群人在排队取钱，你就会想：这么多人在排队，他们是不是知道点什么？于是你也去排。每多一个人排队，队伍就看起来更吓人。后面的人看到这么长的队伍，就越觉得银行要破产的传言可能是真的。所以，哪怕一开始传言是假的，挤兑本身也会把银行拖垮。
 
-再小一点的，抄作业。班里第一名先写完，但答案是错的；第二名对一下答案，也没多想，照着抄了，一样是错的；第三个人本来写对了，可一看前面两个人答案一模一样，心里先虚了，最后还是改成了跟他们一样的错答案。
+最后是一个同学们都很熟悉的：抄作业。通常是最厉害的同学先把作业写完。假设班里的第一名先写完了，但他没有注意到老师设的陷阱，答案是错的。第二名也写完了，同样没注意到陷阱。他跟第一名一比，一模一样，信心大增。后来第三个人看到第一名和第二名写的作业，居然跟自己的不一样。哪怕第三名写的是对的，他看到前面两个那么厉害的人跟他写的不一样，心里就虚了，最后还是改成了跟他们一样的错误答案。
 
-你看这几个例子，讲的其实是同一件事。单拎出每一步来看，都不离谱——看见人排队，我就跟着排；看见价格跌，我心里就发慌；看见别人去取钱，我也去取。谁都会这么想，很正常。可问题就在这儿：一个人这么想没事，一千个人都这么想、还一个看着一个，就出事了。前面的人怎么做，后面的人就把它当成线索；后面的人再怎么做，又成了更后面的人的线索。一层一层传下去，越传越离谱，看着看着，就离事实越来越远了。这东西有个名字，叫信息级联。听着挺学术，其实就一句话：大家都在看别人怎么办，看着看着，就离事实越来越远了。
+我讲这几个例子，是想说这些其实都是同一件事。对每一个人来讲，这么做都是理性的；对整个群体来讲，却不一定是好事。我看见别人排队，我就跟着排；我看见价格跌，心里发慌，我就跟着卖；我看见别人取钱，就觉得银行真的要破产了，我也去取。谁都会这么想。但问题是：当前面的人做错的时候，你会从他们做错的行为里推断出错误的信息。一旦这个错误的信息盖过了你自己的判断，你也会跟着做错误的行为。而这个错误的行为又变成了后面的人的线索，后面的人怎么做，又变成了更后面的人的线索。这样一层一层传下去，错误就不断地加强，离真正该做的事越来越远。
 
 ---
 
@@ -33,13 +41,13 @@ Key terms / 关键术语：**\(G/B\)** = true state 真实状态（好吃/不好
 
 **EN:** “Okay, let's simplify. One restaurant. The true state is either Good or Bad — one half each, to start. People show up one at a time. Each person gets a private signal, \(g\) or \(b\), and that signal is 70% accurate. So: the probability of \(g\) given \(G\) is 0.7; the probability of \(b\) given \(G\) is 0.3; the probability of \(g\) given \(B\) is 0.3; and the probability of \(b\) given \(B\) is 0.7.
 
-Here's the key assumption: given the state, the signals are conditionally independent. In plain English — once you know whether the restaurant is Good or Bad, the signal A gets has nothing to do with the signal B gets. They only look related because they're both about the same state.
+Here's the key assumption: given the state, the signals are conditionally independent. In plain English — once you know whether the restaurant is Good or Bad, the signal A gets has nothing to do with the signal B gets. They only look related because the signals everyone receives are based on the same restaurant.
 
 And the actions? Just two: Line up or Drop. The rule is simple: if the probability of Good is above one half, Line up; below one half, Drop; exactly one half, flip a coin — each with probability one half. Our goal is to follow Person 1, Person 2, and Person 3 — and watch Person 3 throw away his own signal.”
 
 **中：** 「我们先把场景简化。只有一家餐厅，真实状态要么是“好吃”，要么是“不好吃”，事先各有一半概率。人一个一个地来，每个人都会拿到一个私人信号：\(g\) 或者 \(b\)，准确率七成。也就是说：餐厅真的好吃时，七成的人拿到 \(g\)；餐厅真的不好吃时，七成的人拿到 \(b\)。
 
-这里有个关键假设：给定真实状态，每个人拿到的信号之间是条件独立的。说人话就是——餐厅到底好吃还是不好吃一旦定下来，A 拿到什么信号，不会影响 B 拿到什么信号；它们看上去相关，只是因为大家都在猜同一件事。
+这里有个关键假设：给定真实状态，每个人拿到的信号之间是条件独立的。说人话就是——餐厅到底好吃还是不好吃一旦定下来，A 拿到什么信号，不会影响 B 拿到什么信号；它们看上去相关，只是因为大家收到的信号都是根据同一家餐厅。
 
 每个人只有两个动作：排队，或者离开。规则很简单：觉得“好吃”的概率大于一半，就排队；小于一半，就离开；正好一半，就抛硬币，各一半概率。接下来，我们跟着前三个人走一遍，重点看第三个人：他为什么会在决策时把自己的信号压过去。」
 
@@ -139,10 +147,22 @@ And that's why this is the start of the information cascade. Person 3's line-up 
 
 ## 9 · Takeaways 结语（~2 min）
 
-**EN:** “So here's the takeaway. If everyone just used their own signal, and we aggregated all of them, private information would keep feeding into the public record. But in a cascade, choices come one after another. Early actions become public clues — and the people who come later can rationally ignore their own signals. Following the crowd can be rational for each person — and still bad for the group.
+**EN:** “So here's the takeaway. Whether private signals can be successfully aggregated depends on whether the choices are made simultaneously or sequentially.
 
-And it's the same logic as Margaret's queue, NVIDIA's crash, the bank run — and homework copying. Any questions?”
+When the choice is simultaneous, everyone can use their own private signal. And when the public decision depends on each person's private decision, it effectively uses all the private signals available. So information can be successfully aggregated.
 
-**中：** 「所以结论是：如果每个人都只用自己手里的信号，我们再把这些结果汇总起来，私人信息就会源源不断地进入公共记录。但在信息级联里，选择是一个接一个发生的：早期的行动变成了公开线索，后来的人也就可能理性地忽略掉自己的信号。跟风，对每个人也许都是理性的，对整个群体却未必是好事。
+On the other hand, if people make choices one after another, early actions become public clues. If a public clue is so strong that it dominates your private signal, following the crowd can be rational for each person, but bad for the group.
 
-玛嘉烈的长队、英伟达的暴跌、银行挤兑，还有抄作业——背后都是同一套逻辑。有问题吗？」
+Finally, two questions. Does herding become easier or harder when the private signal becomes more precise? Harder. When the signal becomes more precise, you rely more on your private signal and less on the public history, so a cascade is less likely.
+
+Second: to prevent herding, should we let the people with more information speak first? If we do, everyone puts more weight on the public history, and that is not optimal. To prevent herding, the person with the most information should speak last. In a meeting, the boss usually makes the concluding remarks last. If the boss spoke first, everyone would just follow the boss's opinion.”
+
+**中：** 「所以结论是：私人信号能不能被成功汇总，取决于大家是同时做决定，还是一个接一个做决定。
+
+如果是同时做决定，每个人都可以用上自己的私人信号。而公开的决定又取决于每个人的私人决定，也就等于用上了所有能用的私人信号。信息就可以被成功汇总。
+
+反过来，如果大家一个接一个做决定，早期的行动就变成了公开线索。一旦公开线索强到盖过你自己的私人信号，跟风对每个人都可以是理性的，对整个群体却是坏事。
+
+最后问两个问题。私人信号变得更精确时，从众会更容易，还是更难？更难。信号更精确时，你会更依赖自己的私人信号，而不是公共历史，所以级联更不容易发生。
+
+第二个：为了防止从众，该不该让信息更多的人先说？如果让他们先说，后面的人就会更看重公共历史，这并不是最优的。为了防止从众，信息最多的人应该最后说。开会的时候，老板通常最后做总结。如果老板第一个开口，大家就只会跟着老板的意见走。」

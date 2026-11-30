@@ -22,18 +22,9 @@
 \setbeamercolor{normal text}{fg=black,bg=white}
 \metroset{block=fill}
 
-% Reliable total (written to .aux; needs 2 compiles)
-\makeatletter
-\providecommand{\TotalSlideCount}{??}
-\AtEndDocument{%
-  \if@filesw
-    \immediate\write\@auxout{\gdef\string\TotalSlideCount{\theframenumber}}%
-  \fi
-}
-\makeatother
 \setbeamertemplate{footline}{%
   \leavevmode\hfill
-  {\normalsize\insertframenumber\,/\,\TotalSlideCount}
+  {\normalsize\insertframenumber\,/\,\inserttotalframenumber}
   \hspace*{1.5em}\null
 }
 
@@ -47,7 +38,7 @@
 
 \begin{document}
 
-\begin{frame}[plain]
+\begin{frame}[plain,noframenumbering]
 \vspace*{-0.6cm}
 \titlepage
 \end{frame}
@@ -246,10 +237,11 @@
 %--------------------------------------------------
 \begin{frame}{Takeaways}
 \begin{itemize}
-  \item If everyone used only their own signal and we aggregated, private information would keep entering the public record.
-  \item In a cascade, choices are sequential: early actions become public clues, so later people may rationally ignore their own signals.
-  \item Does herding become easier or harder when the signal becomes more precise?
-  \item To prevent herding, should we let the people with more information speak first?
+  \item Whether private signals can be successfully aggregated depends on whether choices are made simultaneously or sequentially.
+  \item Simultaneous: everyone uses their own signal, and the public decision uses all of those signals, so information is aggregated.
+  \item Sequential: early actions become public clues. If those clues dominate a later person's private signal, following the crowd can be rational for each person and bad for the group.
+  \item Does herding become easier or harder when the private signal becomes more precise?
+  \item To prevent herding, should the person with the most information speak first?
   \item Same logic: Margaret's queues, NVDA, bank runs.
 \end{itemize}
 \end{frame}
