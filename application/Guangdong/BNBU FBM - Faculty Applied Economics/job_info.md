@@ -43,5 +43,5 @@ In progress.
 - `Cover_Letter_HSU_Ke_Cheng_BNBU_AE.tex` / `.pdf`
 - `CV_HSU_Ke_Cheng_BNBU_AE.tex` / `.pdf` (teaching courses highlighted; **no** BNBU-format pub list in CV)
 - `Publication_List_HSU_Ke_Cheng_BNBU_AE.tex` / `.pdf` (2 working papers + 2 WIP in BNBU format)
-- `Educational_Diplomas_and_Certificates_HSU_Ke_Cheng.pdf` (学历证书; 3 pages, time order: BSc 2020 → MPhil 2022 → PhD expected-graduation letter)
+- `Educational_Diplomas_and_Certificates_HSU_Ke_Cheng.pdf` (学历证书; 3 pages, time order: BSc 2020 → MPhil 2022 → signed PhD expected-graduation letter, `files/JMP_package_HSU_Ke_Cheng/Expected_Graduation_Confirmation_Letter.pdf`)
 - `Application_Package_HSU_Ke_Cheng_BNBU_AE/` — cover, CV, publication list, diplomas/certificates, combined two-sample PDF

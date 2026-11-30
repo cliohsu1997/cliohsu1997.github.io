@@ -39,8 +39,11 @@ Age rule on the notice: in principle no older than 38 (born on or after 1 Januar
 The notice does not publish a file checklist. It says to enter true personal information on the portal. Local file prepared for upload, in the same style as the Nankai photo CV:
 
 1. Curriculum vitae with formal photo — `CV_HSU_Ke_Cheng_CUFE.pdf` (photo: `photo_formal.jpg`)
+2. Educational diplomas and certificates — `Educational_Diplomas_and_Certificates_HSU_Ke_Cheng.pdf` (3 pages, time order: BSc 2020, MPhil 2022, signed PhD expected-graduation letter from `files/JMP_package_HSU_Ke_Cheng/Expected_Graduation_Confirmation_Letter.pdf`)
+3. Working papers — `Working_Papers/` (full JMP and Product Design) and `Working_Papers_HSU_Ke_Cheng.zip`
+4. How to request recommendation letters — `Reference_Letters_HSU_Ke_Cheng_CUFE.pdf`
 
-No job-market paper is stored in this folder. The application is portal-only, not an email packet.
+The application is portal-only, not an email packet. The job-market paper in `Working_Papers/` is the full PDF.
 
 ## Recommendation letters
 The university notice does not ask writers to email letters. No row in `recommendation_letters_to_send`.
