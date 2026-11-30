@@ -195,6 +195,16 @@
   \cdot
   \Pr(b\mid G,\mathrm{LU}_1,\mathrm{LU}_2)\\
   &=
+  \Pr(s_1=g\mid G)
+  \cdot
+  \bigl[
+  \Pr(s_2=g\mid G)\cdot 1
+  +
+  \Pr(s_2=b\mid G)\cdot\tfrac12
+  \bigr]
+  \cdot
+  \Pr(b\mid G)\\
+  &=
   0.7\cdot\bigl(0.7+0.3\cdot\tfrac12\bigr)\cdot 0.3
   =
   0.1785.
@@ -238,13 +248,10 @@
 \begin{itemize}
   \item If everyone used only their own signal and we aggregated, private information would keep entering the public record.
   \item In a cascade, choices are sequential: early actions become public clues, so later people may rationally ignore their own signals.
+  \item Does herding become easier or harder when the signal becomes more precise?
+  \item To prevent herding, should we let the people with more information speak first?
   \item Same logic: Margaret's queues, NVDA, bank runs.
 \end{itemize}
-\vspace{0.6em}
-\begin{center}
-\large Does herding become easier or harder\\
-when the signal becomes more precise?
-\end{center}
 \end{frame}
 
 \end{document}
