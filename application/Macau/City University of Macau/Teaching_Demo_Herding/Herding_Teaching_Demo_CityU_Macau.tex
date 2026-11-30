@@ -65,7 +65,7 @@
 \begin{frame}{Setup}
 \begin{itemize}
   \item \textbf{State}: one restaurant is $G$ or $B$, with prior $\Pr(G)=\Pr(B)=\tfrac12$.
-  \item \textbf{Signal}: people arrive one by one; each gets $g$ or $b$ (70\% accurate), \textit{conditionally independent} given the state:
+  \item \textbf{Signal}: people arrive one by one; each gets $g$ or $b$ (70\% accurate):
   \[
   \begin{aligned}
   \Pr(g\mid G)&=0.7,&
@@ -74,6 +74,7 @@
   \Pr(b\mid B)&=0.7.
   \end{aligned}
   \]
+  \item \textit{Conditionally independent} given the state.
   \item \textbf{Definition.} $A$ and $B$ are conditionally independent given the state if
   \[
   \Pr(A,B\mid \text{state})=\Pr(A\mid \text{state})\,\Pr(B\mid \text{state}).
