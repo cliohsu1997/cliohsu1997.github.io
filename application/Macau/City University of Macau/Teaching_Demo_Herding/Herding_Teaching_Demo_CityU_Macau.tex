@@ -89,24 +89,36 @@
   \]
   \item \textbf{Action}: \textbf{Line up} or \textbf{Drop}.
   \item \textbf{Break-even}: Line up if $\Pr(G\mid \text{info}) > \tfrac12$; Drop if $< \tfrac12$; if $= \tfrac12$, choose each with probability $\tfrac12$.
-  \item Goal: Person 1--3; show Person 3 \textit{discards} his own signal.
+  \item Goal: Person 1--3; show Person 3 \textit{discards} his own signal when the first two people line up.
 \end{itemize}
 \end{frame}
 
 %--------------------------------------------------
 \begin{frame}{Person 1 --- Bayes' rule}
 \begin{center}
-\begin{tikzpicture}[x=5.2cm,y=2.2cm]
+\begin{tikzpicture}[x=4.4cm,y=2.5cm]
   \fill[lightblue] (0,0) rectangle (0.5,1);
   \fill[lightcoral] (0.5,0) rectangle (1,1);
   \draw[thick] (0,0) rectangle (1,1);
   \draw[thick] (0.5,0) -- (0.5,1);
   \draw[line width=1.3pt] (0,0) rectangle (0.5,0.7);
   \draw[line width=1.3pt] (0.5,0) rectangle (1,0.3);
-  \node at (0.25,0.88) {\large $G:\tfrac12$};
-  \node at (0.75,0.88) {\large $B:\tfrac12$};
-  \node at (0.25,0.35) {\small $G\cap g:0.35$};
-  \node at (0.75,0.14) {\small $B\cap g:0.15$};
+  \node at (0.25,0.35) {\tiny $\Pr(G\cap g)=0.35$};
+  \node at (0.75,0.15) {\tiny $\Pr(B\cap g)=0.15$};
+  \draw[<->] (0,-0.16) -- (0.5,-0.16);
+  \node[below] at (0.25,-0.16) {\small width $\tfrac12$};
+  \draw[<->] (0.5,-0.16) -- (1,-0.16);
+  \node[below] at (0.75,-0.16) {\small width $\tfrac12$};
+  \draw[<->] (-0.07,0) -- (-0.07,0.7);
+  \node[left] at (-0.07,0.35) {\small height $0.7$};
+  \draw[<->] (1.07,0) -- (1.07,0.3);
+  \node[right] at (1.07,0.15) {\small height $0.3$};
+  \fill[lightblue] (1.38,0.78) rectangle (1.52,0.98);
+  \draw (1.38,0.78) rectangle (1.52,0.98);
+  \node[anchor=west] at (1.56,0.88) {\small state $G$};
+  \fill[lightcoral] (1.38,0.48) rectangle (1.52,0.68);
+  \draw (1.38,0.48) rectangle (1.52,0.68);
+  \node[anchor=west] at (1.56,0.58) {\small state $B$};
 \end{tikzpicture}
 \end{center}
 \vspace{0.1em}
@@ -228,9 +240,10 @@
   \item In a cascade, choices are sequential: early actions become public clues, so later people may rationally ignore their own signals.
   \item Same logic: Margaret's queues, NVDA, bank runs.
 \end{itemize}
-\vspace{0.4em}
+\vspace{0.6em}
 \begin{center}
-\large Questions?
+\large Does herding become easier or harder\\
+when the signal becomes more precise?
 \end{center}
 \end{frame}
 
