@@ -1,0 +1,139 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setCJKmainfont{Microsoft YaHei}
+\usepackage{amsmath,amssymb}
+\usepackage{setspace}
+\setmainfont{Times New Roman}
+\setstretch{1.15}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4em}
+\pagestyle{plain}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Herding under Imperfect Information — English, then Chinese}\\[0.4em]
+{\large \textbf{City University of Macau · ~20 minutes · slides 1--3 in English, then Chinese}}\\[0.55em]
+\end{center}
+
+Key terms / 关键术语：\(G/B\) = true state 真实状态（好吃/不好吃）; \(g/b\) = private signal 私人信号; Line up / Drop = action 行动（排队/离开）; information cascade = 信息级联; herding = 羊群效应; Bayesian updating = 贝叶斯更新.\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{1 · Opening · slide 1}
+
+Hello, I'm Ke Cheng Hsu from the Hong Kong University of Science and Technology. Today I want to talk about something everyone has lived through, but maybe never looked at carefully: herding. Herding means that when you are uncertain, or you do not have enough information, you tend to follow the decision the people before you have already made.\par
+
+Here is the important point. You can see what the people ahead of you decided, and from those decisions you infer what information they had. You combine that inferred information with the information that is yours alone, and then you decide. The people behind you see your decision, and they use it to infer what information you had.\par
+
+``Herding'' sounds bad. It sounds as if the people in front made a mistake, and you followed them and made the same mistake, instead of correcting it. But we also hear another phrase: the wisdom of the crowd. If it is the same people making a decision, why is one of them herding, with a worse outcome, and the other the wisdom of the crowd? The difference is this. One lets everyone decide at the same time. The other lets them decide one by one.\par
+
+Suppose your friend Alice has just started seeing someone, and she asks you and two other close friends whether she should marry him. Friend A says, of course she should. He is tall, rich, and handsome. Every time you go out to eat, he pays, and at dinner he even pours your tea. How thoughtful. The second friend says, of course she should. Every time you travel, he waits two hours at the airport to pick you up. Now it is your turn. You have heard the two friends ahead of you give such good feedback. At this point, even if last week you saw him holding hands with another woman while they were out shopping, you might still think: is that his sister? So you give a good report too. Alice gets three good reports. Her eyes light up. She decides this is a once-in-a-thousand-years man, and she absolutely should marry him.\par
+
+The same situation can turn out completely differently if Alice asks each of you privately, one by one. Why? Because your answer is not affected by what the first two said. She asks them first, and of course they say he is a very good man. When she gets to you, you have not heard their advice, so you will probably tell her, just as it happened, that you saw him out shopping with another woman. In that case, Alice can probably avoid this mistake.\par
+
+The point is this. The wisdom of the crowd usually happens when everyone decides at the same time. If the decisions come one after another, what we call herding is more likely.\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{2 · Examples · slide 2}
+
+The same thing happens around us every day.\par
+
+First, Margaret's egg tarts. They are a very famous egg tart in Macau, in a small alley beside the main street, and there is always a long queue at the door. I walked past once and looked in through the window. They did not look any different from the egg tarts at KFC, and KFC even has mochi, which might taste better. I still made myself queue for twenty minutes. One bite, and they were very ordinary, maybe even oilier than KFC. I already thought they were ordinary. Why did I still queue? Because I saw about twenty or thirty people already in line. From their behavior I inferred that the tarts were delicious. That signal outweighed my own judgment, so I joined the queue.\par
+
+Second, the recent NVIDIA crash. I hope all of you got out of it. I did not. The rumor was that Jensen Huang's mistress, Huang Le, was a spy. But think about it. When you sold, had AI demand, the earnings, or the guidance changed? Apparently not. So why did you sell? Maybe the first group sold, and the price fell. You see the price fall and you panic: do other people know something I don't? Or did I underestimate the effect of Jensen Huang leaving NVIDIA? So you sell too. Once you sell, the price falls further. The people after you see a bigger drop, panic more, and sell too. The fall keeps reinforcing itself.\par
+
+Third, a bank run. You hear a rumor that some bank is going to fail. You may not believe it. But you walk up to the bank and see a crowd queuing to withdraw money. You think: so many people are in line --- do they know something? So you join the queue. Every extra person makes the line look more frightening. The people behind you see that long line and think the rumor is more likely to be true. So even if the rumor was false at the start, the run itself can bring the bank down.\par
+
+Last, something every student knows: copying homework. Usually the strongest student finishes first. Suppose the top student in the class finishes, but misses a trap the teacher set, and the answer is wrong. The second student also finishes, and also misses the trap. He compares his answer with the first student's. They match exactly, and his confidence shoots up. Then a third student sees what the first and second wrote, and it is different from his own answer. Even if the third student's answer was right, he sees that two much stronger students wrote something different, and he loses his nerve. So he changes his answer to the same wrong answer as theirs.\par
+
+These examples are the same thing. For each person, the choice is rational. For the group, it is not necessarily good. I see other people queue, so I queue. I see the price fall and I panic, so I sell. I see other people withdrawing money, so I think the bank really is going to fail, and I withdraw too. Anyone would think that way. The problem is this. When the people in front are wrong, you infer the wrong information from their wrong action. Once that wrong information outweighs your own judgment, you take the wrong action too. That wrong action becomes a clue for the next person, and what that person does becomes a clue for the person after that. Passed on layer by layer, the error keeps getting stronger, and you get further from what you should actually have done.\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{3 · Setup · slide 3}
+
+Let's simplify. There is one restaurant. The true state is either Good or Bad, each with probability one half to start. People arrive one by one. Each person gets a private signal, \(g\) or \(b\), and that signal is 70 percent accurate. So: \(\Pr(g\mid G)=0.7\), \(\Pr(b\mid G)=0.3\), \(\Pr(g\mid B)=0.3\), and \(\Pr(b\mid B)=0.7\).\par
+
+The signals are conditionally independent given the state. Once it is fixed whether the restaurant is good or bad, the signal A gets has nothing to do with the signal B gets. They only look related because the signals everyone receives are based on the same restaurant.\par
+
+Here is the definition. \(A\) and \(B\) are conditionally independent given the state if
+\[
+\Pr(A,B\mid \text{state})=\Pr(A\mid \text{state})\,\Pr(B\mid \text{state}).
+\]\par
+
+Each person has only two actions: Line up, or Drop. If the probability of Good, given what you know, is above one half, Line up. If it is below one half, Drop. If it is exactly one half, flip a coin, each with probability one half. We follow Person 1, Person 2, and Person 3, and watch Person 3 discard his own signal when the first two people line up.\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+
+\section*{4 · Person 1 第一个人}
+
+先看这张图：面积就是概率。左半边是 \(G\)，右半边是 \(B\)；而 \(g\) 这块区域，盖住了“好吃”那边的七成、“不好吃”那边的三成。\par
+
+第一个人手上只有自己的信号 \(g\)。用贝叶斯规则来算：\(\Pr(G\mid g)\) 就是 \(g\) 这块区域里属于“好吃”那部分的占比——\(0.35\) 除以 \(0.35+0.15\)，等于 \(0.7\)。大于二分之一，所以他去排队。记住：后面的人只看得见他的行动，看不见他拿到的信号。\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{5 · Person 2 第二个人}
+
+第二个人看到第一个人排了队——这等于告诉他 \(s_1=g\)。分两种情形。\par
+
+第一种：如果他自己也拿到 \(s_2=g\)，两条正面线索，事后概率大于一半，直接排队。\par
+
+第二种：如果他拿到 \(s_2=b\)，那就是一条正面线索配一条负面线索，力道一样大。算一下：在 \(G\) 之下，联合概率是 \(0.7\times 0.3=0.21\)，在 \(B\) 之下是 \(0.3\times 0.7=0.21\)——这正是条件独立在起作用。两边一样，所以事后概率正好是二分之一。他排不排都行——排队或离开各一半概率。\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{6 · Person 3 写出事后概率}
+
+现在进入正题：前面已经有两个人排上了队，而我自己拿到的是负面信号 \(b\)。我是该跟着排，还是转身走？这取决于 \(\Pr(G\mid \mathrm{LU},\mathrm{LU},b)\)。\par
+
+用贝叶斯公式时，条件要写成“前面的行动加上我的信号”：分子是 \(\Pr(\mathrm{LU},\mathrm{LU},b\mid G)\Pr(G)\)，分母是这一项再加上 \(B\) 之下同样的一项。\par
+
+这里要特别注意：不能把“排队”直接当成 \(g\)。排队是行动，\(g\) 是信号——第二个人就算拿到 \(b\)，也有可能去排队。所以接下来要算的，是 \(\Pr(\mathrm{LU},\mathrm{LU},b\mid G)\) 和 \(\Pr(\mathrm{LU},\mathrm{LU},b\mid B)\) 这两个条件概率。\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{7 · Person 3 条件概率}
+
+为什么可以拆成两个概率相乘？因为前面两个人排不排队，只取决于 \(s_1\) 和 \(s_2\)。给定状态之后，这两个信号与第三个人的 \(b\) 彼此独立，所以 \(b\) 与“两人排队”这一事件条件独立：联合概率等于“两人排队”的概率乘上 \(b\) 的概率。\par
+
+在 \(G\) 之下，拆成三层。第一个人只有拿到 \(s_1=g\) 才会排，所以 \(\Pr(\mathrm{LU}_1\mid G)=0.7\)。在这个前提下，第二个人拿到 \(s_2=g\)（概率 \(0.7\)）一定会排；拿到 \(s_2=b\)（概率 \(0.3\)）则以一半概率排，所以 \(\Pr(\mathrm{LU}_2\mid G,\mathrm{LU}_1)=0.7+0.3\cdot\tfrac12=0.85\)。一旦知道是 \(G\)，第三个人的 \(b\) 就不再依赖前面两次排队，所以 \(\Pr(b\mid G,\mathrm{LU}_1,\mathrm{LU}_2)=0.3\)。相乘：\(0.7\cdot 0.85\cdot 0.3=0.1785\)。\par
+
+在 \(B\) 之下，同样三层，只是概率对调。\(\Pr(\mathrm{LU}_1\mid B)=0.3\)。\(\Pr(\mathrm{LU}_2\mid B,\mathrm{LU}_1)=0.3+0.7\cdot\tfrac12=0.65\)。\(\Pr(b\mid B,\mathrm{LU}_1,\mathrm{LU}_2)=0.7\)。相乘：\(0.3\cdot 0.65\cdot 0.7=0.1365\)。\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{8 · Person 3 合并决定}
+
+先验一样，直接代进去：\(0.1785\cdot\tfrac12\) 除以 \(0.1785\cdot\tfrac12+0.1365\cdot\tfrac12\)，大约是 \(0.57\)——大于二分之一。\par
+
+所以第三个人还是去排队。他把自己那个负面信号压过去了：从前两个人行动里推出来的信息，盖过了他的私人信号。不过这里我们慢一点，因为这是关键的一步；而且“丢掉”并不是说他真的把信号忘了。\par
+
+第三个人拿到的是负面信号 \(b\)。要是他一个人、没有别的信息，他会怎么做？只有 \(b\) 的时候，餐厅“好吃”的概率是 \(0.3\)，低于一半，那他应该走。他自己的信号分明是叫他走的。\par
+
+但他不是一个人。他看到前面两个人都在排队。幻灯片上可以看到，光凭这两个排队，他判断“好吃”的概率是 \(\Pr(G\mid \mathrm{LU},\mathrm{LU})=0.595/(0.595+0.195)\approx 0.75\)——这是很强的“好吃”的证据。\par
+
+现在把三个数摆在一起：只有私人信号，是 \(0.3\)——他会走；只看两个排队，是 \(0.75\)——他会排；两者加在一起，是 \(0.57\)——仍然大于一半，所以还是排。\par
+
+这里有个很细、但很重要的点：他并不是真的把 \(b\) 从脑子里删掉。\(b\) 确实把他的信念拉低了——从 \(0.75\) 拉到 \(0.57\)。但 \(0.57\) 仍然大于一半，所以他的行动看起来就像完全忽略了自己的信号。这就是我们说的“丢掉自己的信号”：不是信念上完全不算它，而是在决策上把它压了过去。\par
+
+这也正是信息级联的起点。第三个人的排队，已经不再透露“我拿到了一个好信号”。它透露的是更弱的东西：“我看到两个人排队，连我自己那个负面信号都没能让我走。”在第四个人眼里，这又像是一次确认。公共记录变得越来越没有信息量，最早的那点错误，就这样一路传了下去。\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{9 · Takeaways 结语}
+
+所以结论是：私人信号能不能被成功汇总，取决于大家是同时做决定，还是一个接一个做决定。\par
+
+如果是同时做决定，每个人都可以用上自己的私人信号。而公开的决定又取决于每个人的私人决定，也就等于用上了所有能用的私人信号。信息就可以被成功汇总。\par
+
+反过来，如果大家一个接一个做决定，早期的行动就变成了公开线索。一旦公开线索强到盖过你自己的私人信号，跟风对每个人都可以是理性的，对整个群体却是坏事。\par
+
+最后问两个问题。私人信号变得更精确时，从众会更容易，还是更难？更难。信号更精确时，你会更依赖自己的私人信号，而不是公共历史，所以级联更不容易发生。\par
+
+第二个：为了防止从众，该不该让信息更多的人先说？如果让他们先说，后面的人就会更看重公共历史，这并不是最优的。为了防止从众，信息最多的人应该最后说。开会的时候，老板通常最后做总结。如果老板第一个开口，大家就只会跟着老板的意见走。\par
+
+\end{document}

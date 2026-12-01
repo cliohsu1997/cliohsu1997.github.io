@@ -1,0 +1,136 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath,amssymb}
+\usepackage{setspace}
+\setmainfont{Times New Roman}
+\setstretch{1.15}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4em}
+\pagestyle{plain}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Herding under Imperfect Information — English Script}\\[0.4em]
+{\large \textbf{City University of Macau · ~20 minutes · slides 1--3 in English, then the English model}}\\[0.55em]
+\end{center}
+
+Key terms: \(G/B\) = true state (good / bad); \(g/b\) = private signal; Line up / Drop = action; information cascade; herding; Bayesian updating.\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{1 · Opening · slide 1}
+
+Hello, I'm Ke Cheng Hsu from the Hong Kong University of Science and Technology. Today I want to talk about something everyone has lived through, but maybe never looked at carefully: herding. Herding means that when you are uncertain, or you do not have enough information, you tend to follow the decision the people before you have already made.\par
+
+Here is the important point. You can see what the people ahead of you decided, and from those decisions you infer what information they had. You combine that inferred information with the information that is yours alone, and then you decide. The people behind you see your decision, and they use it to infer what information you had.\par
+
+``Herding'' sounds bad. It sounds as if the people in front made a mistake, and you followed them and made the same mistake, instead of correcting it. But we also hear another phrase: the wisdom of the crowd. If it is the same people making a decision, why is one of them herding, with a worse outcome, and the other the wisdom of the crowd? The difference is this. One lets everyone decide at the same time. The other lets them decide one by one.\par
+
+Suppose your friend Alice has just started seeing someone, and she asks you and two other close friends whether she should marry him. Friend A says, of course she should. He is tall, rich, and handsome. Every time you go out to eat, he pays, and at dinner he even pours your tea. How thoughtful. The second friend says, of course she should. Every time you travel, he waits two hours at the airport to pick you up. Now it is your turn. You have heard the two friends ahead of you give such good feedback. At this point, even if last week you saw him holding hands with another woman while they were out shopping, you might still think: is that his sister? So you give a good report too. Alice gets three good reports. Her eyes light up. She decides this is a once-in-a-thousand-years man, and she absolutely should marry him.\par
+
+The same situation can turn out completely differently if Alice asks each of you privately, one by one. Why? Because your answer is not affected by what the first two said. She asks them first, and of course they say he is a very good man. When she gets to you, you have not heard their advice, so you will probably tell her, just as it happened, that you saw him out shopping with another woman. In that case, Alice can probably avoid this mistake.\par
+
+The point is this. The wisdom of the crowd usually happens when everyone decides at the same time. If the decisions come one after another, what we call herding is more likely.\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{2 · Examples · slide 2}
+
+The same thing happens around us every day.\par
+
+First, Margaret's egg tarts. They are a very famous egg tart in Macau, in a small alley beside the main street, and there is always a long queue at the door. I walked past once and looked in through the window. They did not look any different from the egg tarts at KFC, and KFC even has mochi, which might taste better. I still made myself queue for twenty minutes. One bite, and they were very ordinary, maybe even oilier than KFC. I already thought they were ordinary. Why did I still queue? Because I saw about twenty or thirty people already in line. From their behavior I inferred that the tarts were delicious. That signal outweighed my own judgment, so I joined the queue.\par
+
+Second, the recent NVIDIA crash. I hope all of you got out of it. I did not. The rumor was that Jensen Huang's mistress, Huang Le, was a spy. But think about it. When you sold, had AI demand, the earnings, or the guidance changed? Apparently not. So why did you sell? Maybe the first group sold, and the price fell. You see the price fall and you panic: do other people know something I don't? Or did I underestimate the effect of Jensen Huang leaving NVIDIA? So you sell too. Once you sell, the price falls further. The people after you see a bigger drop, panic more, and sell too. The fall keeps reinforcing itself.\par
+
+Third, a bank run. You hear a rumor that some bank is going to fail. You may not believe it. But you walk up to the bank and see a crowd queuing to withdraw money. You think: so many people are in line --- do they know something? So you join the queue. Every extra person makes the line look more frightening. The people behind you see that long line and think the rumor is more likely to be true. So even if the rumor was false at the start, the run itself can bring the bank down.\par
+
+Last, something every student knows: copying homework. Usually the strongest student finishes first. Suppose the top student in the class finishes, but misses a trap the teacher set, and the answer is wrong. The second student also finishes, and also misses the trap. He compares his answer with the first student's. They match exactly, and his confidence shoots up. Then a third student sees what the first and second wrote, and it is different from his own answer. Even if the third student's answer was right, he sees that two much stronger students wrote something different, and he loses his nerve. So he changes his answer to the same wrong answer as theirs.\par
+
+These examples are the same thing. For each person, the choice is rational. For the group, it is not necessarily good. I see other people queue, so I queue. I see the price fall and I panic, so I sell. I see other people withdrawing money, so I think the bank really is going to fail, and I withdraw too. Anyone would think that way. The problem is this. When the people in front are wrong, you infer the wrong information from their wrong action. Once that wrong information outweighs your own judgment, you take the wrong action too. That wrong action becomes a clue for the next person, and what that person does becomes a clue for the person after that. Passed on layer by layer, the error keeps getting stronger, and you get further from what you should actually have done.\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{3 · Setup · slide 3}
+
+Let's simplify. There is one restaurant. The true state is either Good or Bad, each with probability one half to start. People arrive one by one. Each person gets a private signal, \(g\) or \(b\), and that signal is 70 percent accurate. So: \(\Pr(g\mid G)=0.7\), \(\Pr(b\mid G)=0.3\), \(\Pr(g\mid B)=0.3\), and \(\Pr(b\mid B)=0.7\).\par
+
+The signals are conditionally independent given the state. Once it is fixed whether the restaurant is good or bad, the signal A gets has nothing to do with the signal B gets. They only look related because the signals everyone receives are based on the same restaurant.\par
+
+Here is the definition. \(A\) and \(B\) are conditionally independent given the state if
+\[
+\Pr(A,B\mid \text{state})=\Pr(A\mid \text{state})\,\Pr(B\mid \text{state}).
+\]\par
+
+Each person has only two actions: Line up, or Drop. If the probability of Good, given what you know, is above one half, Line up. If it is below one half, Drop. If it is exactly one half, flip a coin, each with probability one half. We follow Person 1, Person 2, and Person 3, and watch Person 3 discard his own signal when the first two people line up.\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{4 · Person 1 （~2 min）}
+
+``Here's the picture: area equals probability. The left half is \(G\), the right half is \(B\). And the \(g\) regions cover 70\% of the Good side and 30\% of the Bad side.\par
+
+Person 1 has only his own signal \(g\). By Bayes' rule, the probability of \(G\) given \(g\) is just the Good slice over the whole \(g\) area — \(0.35\) over \(0.35+0.15\), which comes out to \(0.7\). That's above one half — so he Lines up. And remember: everyone else only sees his action, not his raw signal.''\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{5 · Person 2 （~2 min）}
+
+``Person 2 sees Person 1 line up — which tells him \(s_1=g\). Now there are two cases.\par
+
+Case one: Person 2 also gets \(s_2=g\). Two good clues — posterior above one half — so he Lines up.\par
+
+Case two: Person 2 gets \(s_2=b\). Now it's one good clue against one bad clue, equally strong. The joint probability under \(G\) is \(0.7\times 0.3=0.21\); under \(B\) it's \(0.3\times 0.7=0.21\) — that's conditional independence at work. Equal, so the posterior is exactly one half. He's indifferent — Line up or Drop, one half each.''\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{6 · Person 3 — set up Bayes （~2 min）}
+
+``Now here's the story. Two people are already lining up in front of me, and I draw a bad signal \(b\). Do I stay, or do I leave? That all depends on the probability of \(G\) given \(\mathrm{LU},\mathrm{LU},b\).\par
+
+So let's write Bayes' rule with the actions and my signal. Numerator: the probability of \(\mathrm{LU},\mathrm{LU},b\) given \(G\), times the prior. Denominator: that same term, plus the matching one under \(B\).\par
+
+And here's the important warning: don't just swap 'Line up' for \(g\). Line up is an action; \(g\) is a signal. Remember — Person 2 sometimes lines up even with \(b\). So next we need two conditional probabilities: the probability of \(\mathrm{LU},\mathrm{LU},b\) given \(G\), and the same given \(B\).''\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{7 · Person 3 — conditional probabilities （~2.5 min）}
+
+``Split it one person at a time: the probability of \((\mathrm{LU},\mathrm{LU},b)\) given the state equals \(\Pr(\mathrm{LU}_1\mid\text{state})\) times \(\Pr(\mathrm{LU}_2\mid\text{state},\mathrm{LU}_1)\) times \(\Pr(b\mid\text{state},\mathrm{LU}_1,\mathrm{LU}_2)\). The earlier Line-ups depend only on \(s_1\) and \(s_2\). Given the state, those signals are independent of Person 3's \(b\), so the last factor is just the probability of \(b\) given the state.\par
+
+Under \(G\), three layers. Person 1 lines up only if \(s_1=g\), so \(\Pr(\mathrm{LU}_1\mid G)=0.7\). Given that, Person 2 lines up for sure if \(s_2=g\) — probability 0.7 — or with probability one half if \(s_2=b\) — probability 0.3. So \(\Pr(\mathrm{LU}_2\mid G,\mathrm{LU}_1)=0.7+0.3\cdot\tfrac12=0.85\). Person 3's \(b\) does not depend on those Line-ups once we know \(G\), so \(\Pr(b\mid G,\mathrm{LU}_1,\mathrm{LU}_2)=0.3\). Multiply: \(0.7\cdot 0.85\cdot 0.3=0.1785\).\par
+
+Under \(B\): same three layers, with the probabilities flipped. \(\Pr(\mathrm{LU}_1\mid B)=0.3\). \(\Pr(\mathrm{LU}_2\mid B,\mathrm{LU}_1)=0.3+0.7\cdot\tfrac12=0.65\). \(\Pr(b\mid B,\mathrm{LU}_1,\mathrm{LU}_2)=0.7\). Multiply: \(0.3\cdot 0.65\cdot 0.7=0.1365\).''\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{8 · Person 3 — combine, decide, and why he discards his signal（~3.5 min）}
+
+``The priors are equal, so we just plug in: \(0.1785\cdot\tfrac12\) over \(0.1785\cdot\tfrac12+0.1365\cdot\tfrac12\). That comes out to about 0.57 — above one half.\par
+
+So Person 3 still lines up. He discards his own bad signal — the information in the previous players' actions outweighs his private signal. But let's slow down here, because this is the key step — and 'discards' doesn't mean he literally forgets it.\par
+
+Person 3 draws \(b\). If he were alone — no other information — what would he do? With only \(b\), the probability of Good is 0.3. Below one half — so he'd drop. His own signal says: leave.\par
+
+But he's not alone. He sees two people line up. And on the slide you can see what those two Line-ups alone would tell him: \(\Pr(G\mid \mathrm{LU},\mathrm{LU})=0.595/(0.595+0.195)\approx 0.75\). That's strong evidence for Good.\par
+
+So put the three numbers side by side. His private signal alone: 0.3 — he'd leave. The two Line-ups alone: 0.75 — he'd line up. Both together: 0.57 — still above one half, so he lines up.\par
+
+And here's the subtle point: he doesn't delete \(b\) from his mind. \(b\) does pull his belief down — from 0.75 to 0.57. But 0.57 is still above one half, so his action looks exactly the same as if he'd ignored \(b\). That's what we mean by 'discarding his own signal': he overrides it in his decision.\par
+
+And that's why this is the start of the information cascade. Person 3's line-up no longer reveals a good private signal. It reveals something weaker: 'I saw two line-ups, and even my bad signal wasn't enough to make me leave.' To Person 4, that looks like one more confirmation. The public record becomes less and less informative — and the early error keeps getting passed down.''\par
+
+\vspace{0.35em}\noindent\rule{\textwidth}{0.3pt}\par
+
+\section*{9 · Takeaways（~2 min）}
+
+``So here's the takeaway. Whether private signals can be successfully aggregated depends on whether the choices are made simultaneously or sequentially.\par
+
+When the choice is simultaneous, everyone can use their own private signal. And when the public decision depends on each person's private decision, it effectively uses all the private signals available. So information can be successfully aggregated.\par
+
+On the other hand, if people make choices one after another, early actions become public clues. If a public clue is so strong that it dominates your private signal, following the crowd can be rational for each person, but bad for the group.\par
+
+Finally, two questions. Does herding become easier or harder when the private signal becomes more precise? Harder. When the signal becomes more precise, you rely more on your private signal and less on the public history, so a cascade is less likely.\par
+
+Second: to prevent herding, should we let the people with more information speak first? If we do, everyone puts more weight on the public history, and that is not optimal. To prevent herding, the person with the most information should speak last. In a meeting, the boss usually makes the concluding remarks last. If the boss spoke first, everyone would just follow the boss's opinion.''\par
+
+\end{document}
