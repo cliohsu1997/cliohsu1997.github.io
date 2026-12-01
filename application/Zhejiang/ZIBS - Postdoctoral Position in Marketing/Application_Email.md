@@ -21,7 +21,7 @@ Please find attached a zip with:
 4. Teaching statement
 5. Job market paper
 6. Working paper, “Product Design with Heterogeneous Search Costs”
-7. Identification documents (Taiwan Mainland Travel Permit and passport)
+7. Identification documents (travel permit and passport)
 8. Expected-graduation confirmation
 
 Crystal, the secretary of the Department of Economics at HKUST, will send the three recommendation letters on behalf of Pak Hung Au, Kohei Kawaguchi, and Kei Kawai to this address.
