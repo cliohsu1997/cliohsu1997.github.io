@@ -45,4 +45,4 @@ JOE takes separate uploads. Local staging folder `Application_Package_HSU_Ke_Che
 Letters via JOE. No row in `recommendation_letters_to_send`.
 
 ## Status
-Application list: To apply.
+Application list: Complete.
