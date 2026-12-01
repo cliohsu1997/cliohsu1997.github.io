@@ -25,11 +25,14 @@ Any field. Named areas include data science, forecasting science, economics, fin
 
 ## Applicant materials
 - CV
-- Three sample research papers (including publications)
+- Three sample research papers (including publications) — **hard requirement**
 - Research proposal for work at the Center
 - Cover letter, job market paper, and transcripts (listed on the JOE requirements box)
 
-Two finished paper PDFs are available. A third sample paper is not. The research statement is the general statement, not a proposal written for the Center.
+Two finished paper PDFs are available. A third sample paper is not. **Skip:** do not apply until a third full paper exists.
+
+## Status
+Application list: Skip (need three sample papers; only two full papers).
 
 Files in `Application_Package_HSU_Ke_Cheng_CAS_AMSS/`:
 - `Cover_Letter_HSU_Ke_Cheng_CAS_AMSS.pdf`
@@ -40,4 +43,4 @@ Files in `Application_Package_HSU_Ke_Cheng_CAS_AMSS/`:
 - `Transcript.pdf`
 
 ## Recommendation letters
-Three reference letters, emailed by the writers to [cefs@amss.ac.cn](mailto:cefs@amss.ac.cn) before **2026-12-31**. Tracked in `application/recommendation_letters_to_send.xlsx` / `.pdf`.
+Would be three letters to [cefs@amss.ac.cn](mailto:cefs@amss.ac.cn) by **2026-12-31**. **Removed from** `recommendation_letters_to_send` while skipped.

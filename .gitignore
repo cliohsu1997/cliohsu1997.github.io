@@ -13,3 +13,9 @@ Gemfile.lock
 *.toc
 *.lof
 *.lot
+
+# Personal ID / passport (never push)
+**/07a_Taiwan_Mainland_Travel_Permit.pdf
+**/07b_Passport.jpg
+**/passport.jpg
+application/Zhejiang/ZIBS - Postdoctoral Position in Marketing/Application_Package_HSU_Ke_Cheng_ZIBS.zip
