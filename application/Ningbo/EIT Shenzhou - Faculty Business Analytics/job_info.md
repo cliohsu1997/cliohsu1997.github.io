@@ -43,7 +43,7 @@ The school page asks for three representative papers and for each referee's affi
 **Three** letters, emailed by Crystal to [SHENZHOU@eitech.edu.cn](mailto:SHENZHOU@eitech.edu.cn), copy [faculty-hire@eitech.edu.cn](mailto:faculty-hire@eitech.edu.cn): Pak Hung Au, Kohei Kawaguchi, and Kei Kawai. Tracked in `recommendation_letters_to_send` (**To send**). Subject in the Excel file, the subject the AIS posting requires for this inbox: `Application for Business Analytics Faculty Position (AIS)`.
 
 ## Status
-To apply.
+Complete.
 
 ## Files
 - `Cover_Letter_HSU_Ke_Cheng_EIT.tex` / `.pdf`
