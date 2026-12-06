@@ -38,5 +38,5 @@ To apply (package ready for Interfolio).
 - `Cover_Letter_HSU_Ke_Cheng_Wenzhou_Kean.tex` / `.pdf` (1 page; 6 Dec 2026)
 - `Teaching_Statement_with_Evidence_HSU_Ke_Cheng.pdf` (teaching statement + teaching evaluations)
 - `Reference_Contacts_HSU_Ke_Cheng_Wenzhou_Kean.tex` / `.pdf`
-- `Application_Package_HSU_Ke_Cheng_Wenzhou_Kean/` — cover, CV, transcript, research statement, teaching+evidence, reference contacts (**no JMP** in folder; upload JMP on Interfolio from `files/JMP_HSU_Ke_Cheng.pdf`)
+- `Application_Package_HSU_Ke_Cheng_Wenzhou_Kean/` — cover, CV, transcript, research statement, teaching+evidence, reference contacts, full JMP (`07_JMP_HSU_Ke_Cheng.pdf`)
 - `Interfolio_Upload_Checklist.md`
