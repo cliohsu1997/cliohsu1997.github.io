@@ -1,25 +1,19 @@
-# Personal introduction (about 3 minutes)
+# Personal introduction (about 2.5–3 minutes)
 
-Spoken opening for a 30-minute academic interview. Target: about 400–450 words (~3 minutes at a calm pace). Framed from the rehearsal on the call: dynamic uncertainty on the consumer side and the seller side.
-
-Clock for the half hour:
-
-- this introduction, about 3 minutes
-- return policy in e-commerce, about 20 minutes (`return_policy_20min.md`)
-- unsold books, then search, about 5 minutes (`other_papers_5min.md`)
+Spoken opening for an academic interview (~355 words, calm pace). Framed around dynamic uncertainty on the consumer side and the seller side.
 
 ---
 
-Hello, I'm Ke-Cheng Hsu. Please call me Clio. I'm a Ph.D. candidate in economics at the Hong Kong University of Science and Technology, and I expect to finish in June 2027. My fields are industrial organization and the digital economy.
+Hello, I'm Ke-Cheng Hsu—please call me Clio. I'm a Ph.D. candidate in economics at the Hong Kong University of Science and Technology, expecting to graduate in June 2027. My research focuses on empirical industrial organization and the digital economy.
 
-The theme that runs through my work is how people make decisions under dynamic uncertainty. By that I mean a choice made before the uncertainty is resolved, when adjusting later is costly. The early decision and the later adjustment have to be thought about together.
+The common thread across my work is how agents make decisions under dynamic uncertainty—making a choice before uncertainty is resolved, when adjusting later is costly. Because of that friction, the upfront decision and the later adjustment have to be analyzed together.
 
-On the consumer side, the uncertainty is about whether a product fits. If that uncertainty is resolved before the purchase, the problem is search: the buyer decides which products to look at, and the cost of search shapes what they even consider. If the uncertainty is resolved only after the purchase, the problem is returns: the buyer decides whether to keep the good or send it back, and the return policy shapes both the purchase and the return. My specialization is return policy. I study how lenient a seller's return policy should be when buyers learn fit after they buy, and how that policy trades off more sales against more returns.
+On the consumer side, the uncertainty is about product fit. When fit is resolved before purchase, the problem is consumer search: search costs shape not just how much buyers search, but which products they even consider. When fit is resolved after purchase, the problem is product returns: the return policy shapes both who buys and who sends items back. My job market paper focuses on this second margin—studying how lenient an e-commerce return policy should be when it trades off more sales against more returns.
 
-On the seller side, the uncertainty is about demand. Sellers choose price and inventory before they know how many people will buy. If demand exceeds inventory, there is a stockout, and that is costly. If demand falls short, there is leftover stock, and that is costly too. So the seller decides in anticipation of that costly adjustment later. My work with coauthors on inventory and pricing under resale price maintenance is in that spirit: how a pricing rule interacts with how much stores order, and how much ends up unsold.
+On the seller side, the uncertainty is about demand. Firms set prices and order inventory before knowing how many buyers will show up, facing costly stockouts if demand is high and costly leftovers if demand is low. In my work with coauthors on Japanese book retail under resale price maintenance, we study how fixed retail prices shape store ordering and unsold waste.
 
-So across the projects I ask the same kind of question: how do people decide under dynamic uncertainty, and what happens when a rule that looks good on one margin does harm on the other? I like the work to start from the data. I clean the records, write down what the descriptives already show, and only then estimate a model that can rank a policy a seller or a platform could change.
+Across these projects, I like to start from rich microdata—letting the descriptive patterns guide a structural model that can directly evaluate policies a platform, seller, or regulator could actually implement.
 
-I am on the academic market because I want to keep doing this research, and because I want teaching to be part of the job. I lecture the M.Sc. math camp and I have been a teaching assistant for undergraduate and Ph.D. courses. I would be glad to teach industrial organization, empirical methods, and a core undergraduate course.
+I'm on the academic market because I want to keep pursuing this research agenda and make teaching a core part of my career. I teach the M.Sc. math camp at HKUST and have been a TA for both undergraduate and Ph.D. courses, and I'd be excited to teach industrial organization, empirical methods, and core undergraduate economics.
 
-I will use the next twenty minutes on return policy, and the last five minutes on the inventory paper and the search paper. Please stop me whenever something is unclear. I would be happy to take questions.
+Next, I'll walk through my job market paper on e-commerce return policy, and then briefly share my work on book inventory and consumer search. Please feel free to jump in with questions at any point.

@@ -1,29 +1,25 @@
-# Other papers (about 5 minutes)
+# Other papers (about 4–5 minutes)
 
-Two chunks for the last five minutes. About two and a half minutes each. Do not call either paper a job-market paper.
+Two chunks (~2 minutes each, ~405 words total). Do not call either paper a job-market paper.
 
-If the clock is short, do chunk 1 through the 20 percent result, then chunk 2 through the price result, and stop.
+If the clock is short, cover Chunk 1 through the 20 percent marginal-cost result, then Chunk 2 through the price result, and wrap up.
 
 ---
 
-## Chunk 1 — Unsold books (about 2.5 minutes)
+## Chunk 1 — Unsold books (about 2 minutes)
 
-The next paper is with Kohei Kawaguchi and Kei Kawai. It is still in progress. The title is "Too Much Unsold Stock?: Environmental Consequences of Price Commitment." The industry is Japanese book retail under resale price maintenance.
+My second paper is work in progress with Kohei Kawaguchi and Kei Kawai, titled "Too Much Unsold Stock?: Environmental Consequences of Price Commitment," studying Japanese book retail under resale price maintenance.
 
-The publisher sets the retail price before demand is known. The store then chooses how many copies to hold. If demand is high, the title stocks out. If demand is low, the store cannot cut the price, so unsold copies go back upstream and are discarded. About 35 to 40 percent of Japanese books printed are discarded. The data are monthly point-of-sale records for more than 1,000 stores: deliveries, sales, and returns, linked by ISBN.
+Under this system, publishers fix the retail price before demand is realized, and bookstores decide how many copies to stock. When demand is high, titles stock out; when demand is low, stores cannot discount, so unsold copies are sent back and pulped—roughly 35 to 40 percent of all books printed in Japan end up discarded. We study this using monthly point-of-sale records on deliveries, sales, and returns across more than 1,000 bookstores, linked by ISBN.
 
-The same rule does two things. A price that cannot fall gives the store a reason to hold inventory, so shoppers still find the book when demand is low. That is the benefit. The cost is the waste when demand disappoints. We want both, which is why a static model is not enough.
+Resale price maintenance creates a clear trade-off: by preventing price wars, it encourages bookstores to hold larger inventories and improves availability for readers, but it also generates massive waste when demand falls short. Capturing both requires a dynamic inventory model. Empirically, we find that when a title stocks out, readers do not travel to another region—they switch to another title or wait. Moreover, a standard static model that ignores inventory and demand uncertainty overstates marginal cost by about 20 percent, distorting any welfare or environmental evaluation. Our next step is testing whether a deposit-refund policy can curb waste without sacrificing availability.
 
-What I will defend today is not the unfinished counterfactual. Stockouts do not send shoppers to another region. They switch to another title, or they wait and buy later. And a static model that ignores inventory and demand uncertainty overstates marginal cost by about 20 percent. Any account of the environmental cost that starts from that static cost will be off. Whether a deposit-refund tax can cut the waste without giving up the inventory is still open. I will not quote a number for it.
+## Chunk 2 — Search (about 2 minutes)
 
-## Chunk 2 — Search (about 2.5 minutes)
+My third paper is my M.Phil. thesis with Pak Hung Au, "Product Design with Heterogeneous Search Costs," which looks at product-fit uncertainty before purchase rather than after.
 
-The other paper is my M.Phil. thesis with Pak Hung Au, "Product Design with Heterogeneous Search Costs." This one is about uncertainty before the purchase, not after.
+We build a sequential search model in the spirit of Wolinsky (1986), but allow consumers to differ in their search costs. In equilibrium, shoppers sort by search cost: low-search-cost buyers look for niche products, while high-search-cost buyers stick to standardized ones, and firms design products to separate the two groups.
 
-People search sequentially, as in Wolinsky (1986), but they do not all face the same search cost. Search costs decide not only whether someone searches, but which product they search. In equilibrium they sort. Shoppers with low search costs look for niche products. Shoppers with high search costs look for standardized products. Firms use product design to pull those groups apart.
+Our main finding is that lower search costs are not automatically pro-competitive. While cheaper search encourages more searching—which normally pushes prices down—it also shifts which products consumers search. When that sorting effect dominates, prices for both products can actually rise. Moreover, where in the distribution search costs fall matters: tools that mainly help low-search-cost shoppers tend to raise prices, whereas tools that help high-search-cost shoppers tend to lower them. So whether digital search tools increase competition depends on whose search gets cheaper.
 
-The result that matters is what happens when search gets cheaper. Cheaper search has the usual force: people search more, and that pushes prices down. It also changes which product people search. If that shift in who looks at which product is strong enough, it dominates the search-encouraging effect, and both prices can rise. A fall in search costs is not automatically pro-competitive.
-
-Where the cost falls in the distribution matters, and the two ends do not move together. A technology that helps people who already had low search costs tends to raise prices. One that helps people who found search expensive can lower them. I would not summarize the paper as "the internet makes markets more competitive." It depends on whose search got cheaper.
-
-That is the same theme as the return-policy paper, on the other side of the purchase. There, the costly adjustment is a return. Here, the costly adjustment is another search. In both, a change that looks like it only helps shoppers can move the price the other way.
+This echoes my job market paper from the pre-purchase side: whether the costly adjustment is another search or a product return, a policy or technology that seems purely buyer-friendly can end up pushing prices the other way.
