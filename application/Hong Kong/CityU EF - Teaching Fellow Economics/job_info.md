@@ -54,4 +54,4 @@ Both files are in `Application_Package_HSU_Ke_Cheng_CityU_EF/`.
 Not requested on the posting. **No** `recommendation_letters_to_send` row.
 
 ## Status
-To apply.
+Complete (submitted via CityU online e-recruitment).

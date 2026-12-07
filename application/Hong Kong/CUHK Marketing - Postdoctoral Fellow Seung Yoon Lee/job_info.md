@@ -34,7 +34,7 @@ Letters are not uploaded by the applicant. For confidential reference letters, c
 **Not** on `recommendation_letters_to_send` (portal asks for referee names/contacts only; no Crystal email-at-application row). Cover letter and reference-contacts sheet point Crystal for letter delivery when requested.
 
 ## Status
-To apply (package ready for CUHK career portal).
+Complete (submitted via CUHK Taleo portal).
 
 ## Files
 - `Cover_Letter_HSU_Ke_Cheng_CUHK_Marketing.tex` / `.pdf`
