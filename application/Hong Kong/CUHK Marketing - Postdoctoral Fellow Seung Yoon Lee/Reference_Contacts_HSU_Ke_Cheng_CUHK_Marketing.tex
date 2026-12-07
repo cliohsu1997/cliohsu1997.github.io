@@ -1,0 +1,66 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+\setmainfont{Times New Roman}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\definecolor{rulegray}{RGB}{160,160,160}
+\definecolor{softink}{RGB}{70,70,70}
+
+\newcommand{\refblock}[5]{%
+  \vspace{1.1em}%
+  {\large\bfseries #1}\\[0.35em]
+  {\color{rulegray}\rule{\textwidth}{0.4pt}}\\[0.55em]
+  \begin{tabularx}{\textwidth}{@{}l@{\hspace{1.2em}}X@{}}
+  Title & #2 \\[0.35em]
+  Affiliation & #3 \\[0.35em]
+  Email & \href{mailto:#4}{#4} \\[0.35em]
+  Relationship & #5 \\
+  \end{tabularx}%
+}
+
+\begin{document}
+
+\begin{flushleft}
+Ke Cheng HSU (Clio)\\[0.15em]
+{\small\color{softink}Department of Economics, The Hong Kong University of Science and Technology}\\[0.1em]
+{\small\color{softink}+852 6840 9753 $\cdot$
+\href{mailto:khsu@connect.ust.hk}{khsu@connect.ust.hk} $\cdot$
+\href{https://cliohsu1997.github.io}{cliohsu1997.github.io}}
+\end{flushleft}
+
+\vspace{1.2em}
+{\LARGE\bfseries Professional References}\\[0.35em]
+{\color{rulegray}\rule{\textwidth}{1.1pt}}\\[0.45em]
+{\small\color{softink}Application for Postdoctoral Fellow (Quantitative Marketing)\\
+Department of Marketing, CUHK Business School (Job 2600020Z)}
+
+\refblock{1.\quad Pak Hung Au}
+{Associate Professor}
+{Department of Economics, Hong Kong University of Science and Technology}
+{aupakhung@ust.hk}
+{Thesis supervisor / committee member}
+
+\refblock{2.\quad Kohei Kawaguchi}
+{Associate Professor}
+{Department of Economics, Hong Kong University of Science and Technology}
+{kkawaguchi@ust.hk}
+{Thesis committee member}
+
+\refblock{3.\quad Kei Kawai}
+{Professor}
+{Department of Economics, University of Tokyo}
+{kawaixkei@gmail.com}
+{Thesis committee member}
+
+\vspace{1.6em}
+{\color{rulegray}\rule{\textwidth}{0.4pt}}\\[0.6em]
+{\footnotesize\color{softink}
+For confidential recommendation letters, please contact Crystal (\href{mailto:cecrystal@ust.hk}{cecrystal@ust.hk}), secretary of the Department of Economics at the Hong Kong University of Science and Technology. Crystal will send the letters on behalf of the referees listed above.}
+
+\end{document}

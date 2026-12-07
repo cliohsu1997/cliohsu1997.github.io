@@ -1,0 +1,55 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.60in]{geometry}
+\usepackage{fontspec}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, urlcolor=blue, linkcolor=black}
+\pagestyle{empty}
+\setlength{\parskip}{0.40em}
+\setlength{\parindent}{0pt}
+\setstretch{0.93}
+\setmainfont{Times New Roman}
+\setlist[itemize]{leftmargin=1.25em, itemsep=0.16em, topsep=0.14em, parsep=0pt}
+
+\begin{document}
+
+\begin{flushleft}
+Ke Cheng HSU (Clio) \\
+Department of Economics, The Hong Kong University of Science and Technology \\
+Clear Water Bay, Kowloon, Hong Kong $\cdot$ +852 6840 9753 $\cdot$ \href{mailto:khsu@connect.ust.hk}{khsu@connect.ust.hk} $\cdot$ \href{https://cliohsu1997.github.io/}{cliohsu1997.github.io}
+\end{flushleft}
+
+7 December 2026
+
+\vspace{0.05em}
+Professor Seung Yoon Lee \\
+Department of Marketing, CUHK Business School \\
+The Chinese University of Hong Kong
+
+\vspace{0.05em}
+Dear Professor Lee,
+
+I am writing to apply for the Postdoctoral Fellow position in Quantitative Marketing (Job~2600020Z) under your supervision, commencing January 2027. I am a Ph.D.\ candidate in Economics at HKUST (expected June 2027; available January 2027), specializing in structural modeling, empirical industrial organization, and high-performance computation. I am very interested in working on your research agenda in digital marketing, virtual environments, and generative AI---particularly where dynamic structural models of heterogeneous consumers meet large-scale computation and machine learning.
+
+My quantitative and computational toolkit is built to contribute immediately to these projects:
+\begin{itemize}
+  \item \textbf{Structural \& Dynamic Structural Models:} Static and dynamic structural estimation with heterogeneous agents, including the conditional choice probability (CCP) approach, MLE, GMM, minimum distance, EM algorithms, bootstrap inference, iterative equilibrium solvers, and Monte Carlo validation of counterfactual policy rankings.
+  \item \textbf{Computational Speedup, HPC \& Version Control:} Accelerating estimation and simulation bottlenecks in C++, Python, R, Stata, and MATLAB; parallelizing workloads on HPC/SLURM clusters and AWS; and maintaining clean, reproducible collaborative workflows with Git/GitHub version control.
+  \item \textbf{Econometrics, Foundational ML \& Platform Data:} 2SLS/IV, panel methods, and standard ML (LASSO, decision trees, random forests, and clustering such as $k$-means); pipelines on large platform/POS datasets (tens of billions of records), web scraping, and OCR digitization in Python. Candidly, my core strength is structural econometrics rather than advanced ML, though my math and coding training lets me pick up new ML methods quickly (within about two weeks) when a project requires them.
+\end{itemize}
+
+My job market paper, ``Designing Return Policy in E-Commerce: A Trade-off between Purchase and Return Efficiency,'' demonstrates this workflow on digital-platform data. Using Taobao apparel transactions ($\sim$62M RMB across six categories), I built Python scraping and OCR pipelines to digitize unstructured product attributes, estimated a structural model of purchase, return-shipping-insurance adoption, and return via GMM with bootstrap inference, and scaled estimation and Monte Carlo validation on AWS and HPC/SLURM. Counterfactuals show how optimal policy depends on category heterogeneity: automatic coverage performs better in high-margin, high-salvage categories by expanding valuable purchases, optional coverage performs better in thinner-margin categories by curbing excessive returns, and a discounted price paired with a moderate restocking fee outperforms both across most categories.
+
+My other projects reflect the same focus on dynamic structural modeling, computation, and design under heterogeneity. In ``Too Much Unsold Stock?: Environmental Consequences of Price Commitment'' (with Kohei Kawaguchi and Kei Kawai), I estimate a dynamic structural oligopoly model of pricing and inventory under demand uncertainty, focusing on stationary equilibrium, on Japanese bookstore POS panels (tens of billions of records, 1{,}000+ stores) merged with Amazon attributes scraped in Python, pairing 2SLS/LASSO estimation with fast C++ stationary-equilibrium simulations to quantify unsold-stock waste and counterfactual policies. In ``Product Design with Heterogeneous Search Costs'' (with Pak Hung Au), I model how firms choose observable product designs under heterogeneous search costs---a perspective that extends naturally to digital content design and targeting under heterogeneous preferences. Together, these projects prepare me to contribute immediately to your research on digital marketing, virtual environments, and generative AI.
+
+I have uploaded my CV, job market paper, and three referee contacts through the CUHK career portal. For confidential recommendation letters, please contact Crystal (\href{mailto:cecrystal@ust.hk}{cecrystal@ust.hk}), secretary of the Department of Economics at HKUST; she will send the letters on behalf of Pak Hung Au, Kohei Kawaguchi, and Kei Kawai. Thank you for your time and consideration. I can be reached at \href{mailto:khsu@connect.ust.hk}{khsu@connect.ust.hk} or +852 6840 9753.
+
+\vspace{0.12em}
+Sincerely,
+
+\vspace{0.12em}
+Ke Cheng HSU \\
+Ph.D.\ Candidate, Department of Economics, HKUST
+
+\end{document}
