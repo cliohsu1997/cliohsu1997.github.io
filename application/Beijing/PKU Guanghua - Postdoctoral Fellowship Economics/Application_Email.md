@@ -19,8 +19,8 @@ Please find attached:
 1. Curriculum vitae
 2. Identification document (Mainland Travel Permit for Taiwan Residents)
 4. List of academic achievements
-5. Two papers: my job market paper, and the current working paper “Complementarity, Partial Returns, and Monopoly Welfare”
-6. Essay on long-term career goals and my research plan for the postdoctoral period. The essay states that I will finish that working paper during the fellowship, and it sets out the other research proposals.
+5. Two papers: my job market paper, and “Product Design with Heterogeneous Search Costs” (with Pak Hung Au)
+6. Essay on long-term career goals and my research plan for the postdoctoral period. The essay says I will finish the job market paper, the product-design paper, the bookstore paper with Kohei Kawaguchi and Kei Kawai, and the pass-through paper. If time allows, I will start three further projects. The first is a preliminary model of complementarity and partial returns.
 7. Academic Integrity Statement
 
 Crystal, the secretary of the Department of Economics at HKUST, will send two recommendation letters, from Kohei Kawaguchi and Kei Kawai, to this address. The subject line will be the same as this email.

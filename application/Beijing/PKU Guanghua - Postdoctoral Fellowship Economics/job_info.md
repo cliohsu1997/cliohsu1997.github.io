@@ -45,7 +45,7 @@ JOE application instructions:
 - `02_Taiwan_Mainland_Travel_Permit.pdf` (台灣居民來往大陸通行證)
 - `04_Academic_Achievements_HSU_Ke_Cheng.pdf`
 - `05a_JMP_HSU_Ke_Cheng.pdf` (full `files/JMP_HSU_Ke_Cheng.pdf`, synced from the RSI draft)
-- `05b_Complementarity_Partial_Returns.pdf` (current working paper; source `Desktop/return/draft/complementarity/model.pdf`)
+- `05b_Product_Design_with_Heterogeneous_Search_Costs.pdf` (second representative paper)
 - `06_Research_Plan_HSU_Ke_Cheng.pdf`
 - `07_Academic_Integrity_Statement_HSU_Ke_Cheng.pdf`
 
