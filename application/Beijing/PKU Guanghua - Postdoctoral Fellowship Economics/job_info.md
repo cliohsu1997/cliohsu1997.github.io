@@ -59,4 +59,4 @@ See `Application_Email.md`.
 Tracked in `application/recommendation_letters_to_send.xlsx` / `.pdf` as **Pending** (not queued for Crystal until you say to send).
 
 ## Status
-To apply.
+Complete. The research plan is the plain-language three-to-four-page essay. Letters from Kohei Kawaguchi and Kei Kawai remain Pending until you ask Crystal to send them.
