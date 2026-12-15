@@ -7,10 +7,10 @@ International Research Fellow (3-year fixed-term; no extension)
 Guangzhou, Guangdong, China
 
 ## Deadline
-**2027-07-31** (JOE listing deadline)
+**2027-07-31** on JOE. The institute page says applications are read as they arrive and the positions stay open until filled.
 
 ## How to apply
-Submit via **JOE**, or email materials to **iesr_job@126.com**. Clearly indicate applying for **“International Research Fellow”**.
+Email materials to **iesr_job@126.com**, or submit via JOE. The institute page asks for email. The subject and the first sentence must say **International Research Fellow**, so this is not mixed with the tenure-track faculty application to the same address.
 
 ## Link / email
 - JOE: [https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478202](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478202)
@@ -22,10 +22,24 @@ Submit via **JOE**, or email materials to **iesr_job@126.com**. Clearly indicate
 Three-year fixed-term research fellowship for outstanding young international scholars. Preferred fields: Economics, AI, and Statistics (non-economists in AI/statistics should show interest in applying work to economics). On-site; independent research; attend IESR academic activities. PhD within the past three years or to be awarded before start. Competitive salary plus research and international travel funding.
 
 ## Applicant materials
-- Cover letter
-- CV
-- Statement outlining the next 3-year research plans
-- Copies of degree certificates and other supporting materials
+The institute page asks for these by email:
+- Cover letter that states **International Research Fellow** — `Cover_Letter_HSU_Ke_Cheng_IESR_IRF.pdf`
+- Detailed CV — `CV_HSU_Ke_Cheng.pdf`
+- Statement of research plans for the next three years — `Research_Plans_3_Year_HSU_Ke_Cheng.pdf`
+- Copies of degree certificates and other supporting materials — `Educational_Diplomas_and_Certificates_HSU_Ke_Cheng.pdf` (B.Sc. and M.Phil.). There is no doctoral diploma. `Expected_Graduation_Confirmation.pdf` is the expected-graduation letter. The job market paper is the supporting paper: `JMP_HSU_Ke_Cheng.pdf` (full PDF).
+
+Files in `Application_Package_HSU_Ke_Cheng_IESR_IRF/`:
+- `Cover_Letter_HSU_Ke_Cheng_IESR_IRF.pdf`
+- `CV_HSU_Ke_Cheng.pdf`
+- `Research_Plans_3_Year_HSU_Ke_Cheng.pdf`
+- `JMP_HSU_Ke_Cheng.pdf`
+- `Educational_Diplomas_and_Certificates_HSU_Ke_Cheng.pdf`
+- `Expected_Graduation_Confirmation.pdf`
+
+See `Application_Email.md`.
 
 ## Recommendation letters
-At least **two** recommendation letters — institute page asks materials (including letters) emailed to **iesr_job@126.com**. Tracked in `application/recommendation_letters_to_send.xlsx` / `.pdf`.
+**Three** letters, emailed to **iesr_job@126.com**. Referees: Pak Hung Au, Kohei Kawaguchi, and Kei Kawai. Status in `application/recommendation_letters_to_send.xlsx` / `.pdf`: **Pending**.
+
+## Status
+To apply. The package is assembled. Letters are not queued for Crystal.
