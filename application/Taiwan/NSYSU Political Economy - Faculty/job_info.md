@@ -23,7 +23,7 @@ Two full-time faculty positions. Ph.D. in Economics, Political Economy, Politica
 The department posting on NSTC is the list used here. JOE is the same list except that JOE allows a publication list **or** the job market paper. The package includes both.
 
 1. Cover letter — `Cover_Letter_HSU_Ke_Cheng_NSYSU.pdf`
-2. CV — `CV_HSU_Ke_Cheng.pdf`
+2. CV — `CV_HSU_Ke_Cheng.pdf` (this copy only: **Taiwanese** under the name, and Taiwanese listed as a native language)
 3. Research statement — `Research_Statement_HSU_Ke_Cheng.pdf` (includes the future research plan)
 4. Teaching statement, including courses available to teach — `Teaching_Statement_HSU_Ke_Cheng.pdf`
 5. Publication list — `Publication_List_HSU_Ke_Cheng_NSYSU.pdf` (no journal articles; four writings from the last five years)

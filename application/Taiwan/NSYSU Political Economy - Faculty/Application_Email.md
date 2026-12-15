@@ -11,7 +11,7 @@ Path: `application/Taiwan/NSYSU Political Economy - Faculty/`
 
 Dear Members of the Search Committee,
 
-I am writing to apply for a faculty position in the Department of Political Economy at National Sun Yat-sen University. I am a Ph.D. candidate in Economics at the Hong Kong University of Science and Technology. I expect to graduate in June 2027. My fields are Empirical Industrial Organization and Digital Economics.
+I am writing to apply for a faculty position in the Department of Political Economy at National Sun Yat-sen University. I am Taiwanese. I grew up in Taiwan and can teach in English. I am a Ph.D. candidate in Economics at the Hong Kong University of Science and Technology. I expect to graduate in June 2027. My fields are Empirical Industrial Organization and Digital Economics.
 
 Please find attached my cover letter, CV, research statement, teaching statement, publication list, job market paper, copies of my bachelor's and master's degree certificates, and proof of my expected graduation date. A doctoral diploma is not yet available.
 
