@@ -39,7 +39,7 @@ Files in `Application_Package_HSU_Ke_Cheng_IESR_IRF/`:
 See `Application_Email.md`.
 
 ## Recommendation letters
-**Three** letters, emailed to **iesr_job@126.com**. Referees: Pak Hung Au, Kohei Kawaguchi, and Kei Kawai. Status in `application/recommendation_letters_to_send.xlsx` / `.pdf`: **Pending**.
+**Three** letters, emailed to **iesr_job@126.com**. Referees: Pak Hung Au, Kohei Kawaguchi, and Kei Kawai. Subject in the Excel file: `Recommendation Letters for Ke Cheng HSU — International Research Fellow`. Status in `application/recommendation_letters_to_send.xlsx` / `.pdf`: **To send**.
 
 ## Status
-To apply. The package is assembled. Letters are not queued for Crystal.
+To apply. The package is assembled. The three letters are queued for Crystal.
