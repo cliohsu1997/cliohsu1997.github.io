@@ -56,7 +56,7 @@ See `Application_Email.md`.
 ## Recommendation letters
 **Two** reference letters emailed by the writers to **bsh@gsm.pku.edu.cn**. Referees tracked: Kohei Kawaguchi and Kei Kawai. Subject in the Excel file (same required inbox format): `Ke Cheng HSU + Postdoctoral Fellowship Program in Economics`.
 
-Tracked in `application/recommendation_letters_to_send.xlsx` / `.pdf` as **Pending** (not queued for Crystal until you say to send).
+Tracked in `application/recommendation_letters_to_send.xlsx` / `.pdf` as **To send**.
 
 ## Status
-Complete. The research plan is the plain-language three-to-four-page essay. Letters from Kohei Kawaguchi and Kei Kawai remain Pending until you ask Crystal to send them.
+Complete. The research plan is the plain-language three-to-four-page essay. Letters from Kohei Kawaguchi and Kei Kawai are queued for Crystal.

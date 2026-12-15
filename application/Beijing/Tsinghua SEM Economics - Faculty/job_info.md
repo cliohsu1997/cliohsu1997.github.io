@@ -36,4 +36,7 @@ Files in `Application_Package_HSU_Ke_Cheng_Tsinghua_SEM/`:
 - `Teaching_Evaluations.pdf`
 
 ## Recommendation letters
-Three letters of reference (not required for tenured applicants), emailed to **scholar@sem.tsinghua.edu.cn**. Tracked in `application/recommendation_letters_to_send.xlsx` / `.pdf`.
+Three letters of reference (not required for tenured applicants), emailed to **scholar@sem.tsinghua.edu.cn**. Tracked in `application/recommendation_letters_to_send.xlsx` / `.pdf` as **Pending**.
+
+## Status
+Removed from the application list on 15 December 2026. The folder is unchanged.
