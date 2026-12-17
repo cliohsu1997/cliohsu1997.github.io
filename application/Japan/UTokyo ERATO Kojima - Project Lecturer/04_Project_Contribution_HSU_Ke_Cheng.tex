@@ -1,0 +1,67 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=0.58in,bottom=0.58in,left=0.70in,right=0.70in]{geometry}
+\usepackage{fontspec}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\hypersetup{colorlinks=true, allcolors=black}
+\setmainfont{Times New Roman}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.30em}
+\setstretch{1.01}
+\setlist[itemize]{leftmargin=1.25em, itemsep=0.22em, topsep=0.14em, parsep=0.04em}
+\titleformat{\section}{\large\bfseries}{}{0em}{}
+\titlespacing*{\section}{0pt}{0.48em}{0.14em}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Research Record, Practical Experience, and Project Contribution}\\[0.2em]
+Ke Cheng HSU (Clio)\\[0.08em]
+{\small Project Lecturer Application $\cdot$ ERATO Kojima Market Design Project (Social Implementation Group)}\\
+{\small Graduate School of Economics, The University of Tokyo $\cdot$ \href{mailto:khsu@connect.ust.hk}{khsu@connect.ust.hk}}
+\end{center}
+
+\section{1.\ Research Record}
+
+I am a Ph.D.\ candidate in Economics at the Hong Kong University of Science and Technology (expected graduation: June 2027), working in empirical industrial organization and digital economics. I study how market rules --- return policies, search tools, price controls, and taxes --- shape equilibrium behavior, and use transaction data to test better designs. My enclosed job market paper, \emph{Designing Return Policy in E-Commerce: A Trade-off between Purchase and Return Efficiency}, is my \textbf{representative paper}, alongside \emph{Product Design with Heterogeneous Search Costs}.
+
+\textbf{Designing Return Policy in E-Commerce (Representative Paper).} Online return rates reach nearly 20 percent in the United States and over 35 percent in China. Because buyers get a full refund and ignore seller handling and salvage costs, lenient rules cause excessive returns; stricter rules cut returns, but lower return rates let sellers raise prices and shut out valuable purchases. Using 2017--2023 transaction data from a Taobao women's apparel retailer switching between automatic seller-paid and optional buyer-paid return-shipping insurance across six categories, I estimate purchase, insurance, and return under monopoly pricing. Controlling for product mix and time shocks, list prices are higher under automatic coverage in every category. Automatic coverage wins in high-margin, high-salvage, high-uncertainty categories such as dresses (about 76 vs.\ 74 percent of first-best welfare), while optional coverage wins in lower-margin categories such as tops (where automatic coverage loses roughly half of first-best welfare). Counterfactuals show that removing the full refund backfires, whereas a discounted price paired with a moderate restocking fee beats both insurance regimes in most categories.
+
+\textbf{Product Design with Heterogeneous Search Costs (with Pak Hung Au).} Standard search models predict cheaper search lowers prices, yet online prices often stay dispersed or rise. When observable design separates standardized from niche items, low-search-cost buyers search niche items and high-search-cost buyers stay with standardized items. Cheaper search makes buyers pickier within each group, lowering prices, but also shifts the lowest-cost searchers out of the standardized segment into the niche segment --- raising average search costs in both segments and pushing prices up. Search tools aimed at tech-savvy shoppers (filters or AI plugins) therefore tend to weaken competition, while tools helping high-cost searchers can strengthen it.
+
+\textbf{Too Much Unsold Stock?: Environmental Consequences of Price Commitment (with Kohei Kawaguchi and Kei Kawai; work in progress).} Under resale price maintenance in Japanese publishing, fixed retail prices encourage bookstores to stock more titles when expected demand is low, but prevent price cuts when demand falls short, so millions of unsold books are returned and pulped each year. Using Japanese monthly bookstore point-of-sale data and a dynamic oligopoly model, we measure how much waste stems from price commitment and test whether a deposit-refund tax can cut unsold stock without reducing availability.
+
+\textbf{Pass-Through and Incidence with Product Returns (with Ce Bian and Liang Zhao; work in progress).} Sales taxes are refunded on returns, while marketplaces such as Amazon keep part of their referral fee. Under full refunds, a higher price raises returns among remaining buyers while deterring marginal buyers. When the first effect dominates, a tax hike can lower equilibrium price and cut wasteful returns; when the second dominates, a modest tax or platform fee retention improves welfare by screening out high-return orders.
+
+\section{2.\ Ongoing Research Proposals}
+\begin{itemize}
+  \item \textbf{Complementarity and partial returns (preliminary model completed).} Under free partial returns on matching items (outfits, cameras and lenses), buyers wanting a companion item only for the set return \emph{both} items if one fails. To deter these cascade returns, sellers may raise prices instead of cutting them, hurting welfare under high pass-through or causing under-provision under low pass-through, while strengthening quality and fit-guidance investment. Next: compare separate pricing with bundling and test on multi-item purchase data.
+  \item \textbf{Joint search, purchase, and return.} Better recommendations cut returns before purchase but also let sellers raise prices. I plan to model search, purchase, and return jointly to test whether recommendations cut total waste.
+  \item \textbf{Return rules on two-sided platforms.} Free returns draw frequent returners, raise seller handling costs, and push marginal sellers off the platform. I plan to model this cross-side feedback to compare platform and regulator cost-sharing rules.
+\end{itemize}
+
+\newpage
+\setlength{\parskip}{0.46em}
+\setstretch{1.08}
+
+\section{3.\ Practical Skills, Experience, and Project Contribution}
+
+\textbf{Data and computation.} My empirical work starts from raw commercial transaction logs and point-of-sale panels. For my job market paper, I processed six years of Taobao order-level records (2017--2023) covering purchases, insurance take-up, returns, and policy switches across six apparel categories, and wrote the structural estimation and counterfactual pricing code. For the Japanese publishing project with Prof.\ Kohei Kawaguchi and Prof.\ Kei Kawai (University of Tokyo), I work directly with Japanese monthly bookstore point-of-sale data across municipalities and book categories, building dynamic oligopoly and numerical equilibrium solvers in \textbf{R} and \textbf{C++} and running large-scale jobs on \textbf{AWS} and computing clusters. I also use \textbf{Python} for data processing and automation. Earlier, I worked as a Research Assistant for Prof.\ Benjamin Bernard at National Taiwan University (2020).
+
+\textbf{Teaching.} At HKUST, I designed and taught the 2026 Mathematics Camp for the MSc in Economics, covering linear algebra, statistics, optimization, and dynamic programming (4.53/5). I served as HKUST Business School Teaching Assistant Coordinator (2025--2026) and as a Teaching Assistant across undergraduate macroeconomics, economics of uncertainty and information, and Ph.D.\ microeconomic theory (2020--2025; average 4.72/5). If teaching is part of the role, I can teach applied microeconomics, industrial organization, econometrics, or math methods in English.
+
+\textbf{How I can contribute to the Social Implementation Group.}
+
+\begin{itemize}
+  \item \textbf{Before-and-after empirical evaluation of market rules.} Before a partner firm or municipality switches an auction format, matching mechanism, fee schedule, or recommendation algorithm, we need to know how participants will react; after rollout, we need to verify what actually happened. Given partner transaction or operational logs, I can build the data pipeline, estimate participant preferences and strategic responses, simulate candidate designs under realistic constraints, and evaluate realized outcomes after launch. Because I write the estimation and solver code myself in R, C++, and Python, I can take an empirical project from raw partner data to counterfactual numbers without handing off technical work.
+
+  \item \textbf{Circular-economy and waste-reduction market design in Japan.} The group's recycling-auction and resource-reuse projects connect directly to my ongoing work with Prof.\ Kawaguchi and Prof.\ Kawai on Japanese book returns. Both study an existing Japanese industry rule that generates physical waste and test a concrete redesign using real data --- in our case, whether a deposit-refund tax can curb unsold book waste under resale price maintenance without hurting availability. I already work with Japanese retail and municipal datasets, stockout and inventory constraints, and waste-versus-availability trade-offs.
+
+  \item \textbf{Digital platforms, recommendation systems, and pricing or fee rules.} On two-sided matching, recommendation, and marketplace platforms, evaluations looking only at short-run match or click rates miss how users sort across segments and how sellers adjust prices and participation. My job market paper on return-shipping insurance and restocking-fee menus, my paper with Prof.\ Pak Hung Au on how search filters and AI recommendations alter consumer sorting and prices, and my proposals on two-sided return rules and multi-item partial returns directly address those equilibrium responses. I can apply these models to partner platform data to test whether a proposed recommendation, matching, or fee rule helps once pricing and selection adjust.
+
+  \item \textbf{Team role and languages.} I work, write, and teach fluently in English, and Mandarin is my native language; I am not fluent in business Japanese. On joint projects with domestic partners, Japanese-speaking colleagues can lead external meetings while I handle data pipelines, structural estimation, counterfactual simulations, coauthored international journal papers, and English seminars or teaching. I already collaborate with Japan-based coauthors on Japanese datasets and am ready to work full-time in Tokyo after completing my Ph.D.\ in June 2027.
+\end{itemize}
+
+\end{document}
