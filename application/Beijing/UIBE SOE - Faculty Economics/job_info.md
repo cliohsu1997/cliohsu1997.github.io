@@ -1,7 +1,7 @@
 # University of International Business and Economics (UIBE) — School of Economics
 
 ## Position
-Assistant / Associate / Full Professor (all areas of economics). Preferred fields include Digital Economy, Political Economy, Economic History, and History of Economic Thought.
+The posting is open rank: Assistant / Associate / Full Professor (all areas of economics). Applying as **Assistant Professor**. Preferred fields include Digital Economy, Political Economy, Economic History, and History of Economic Thought.
 
 ## Location
 Beijing, China.
