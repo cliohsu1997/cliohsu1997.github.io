@@ -1,7 +1,7 @@
 # Tsinghua University — School of Economics and Management (SEM), Department of Economics
 
 ## Position
-Professors at all ranks (tenure-track and tenured)
+The posting is open rank: professors at all ranks (tenure-track and tenured). Applying as **Assistant Professor**.
 
 ## Location
 Beijing, China
