@@ -11,7 +11,7 @@
 - **Salary:** from 6 million yen a year, set from background and experience. Dependent, housing, and commuting allowances. Personal research stipend 200,000 yen, plus research expenses up to 200,000 yen a year.
 - **How to apply:** JREC-IN Portal web application only. One zip of PDFs, maximum 30MB, no password. File name `SubmissionDateName.zip` (example: `1217HsuKeCheng.zip` if sent on 17 December). Rename the date if you submit on another day.
 
-This is a different call from the completed SLAS search `D126070158` in `Japan/Musashi University - Faculty Economics/`.
+This is a different call from the completed SLAS search `D126070158` in `Japan/Musashi University - Faculty Economics/` and from the macroeconomics-leaning SLAS search `D126120860` in `Japan/Musashi University SLAS - Fixed-term Economics Macro/` (inquiry `job2@`).
 
 ## Role
 

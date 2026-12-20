@@ -40,7 +40,7 @@ The apply page requires a CV and allows other supplementary information. It does
 The posting does not ask for recommendation letters. No row on `recommendation_letters_to_send`.
 
 ## Status
-To apply.
+Complete.
 
 ## Files
 - `Cover_Letter_HSU_Ke_Cheng_PolyU_AI.tex` / `.pdf`
