@@ -33,4 +33,4 @@ Files in `Application_Package_HSU_Ke_Cheng_ZUFE_Public_Finance/`:
 - `Product_Design_with_Heterogeneous_Search_Costs.pdf`
 
 ## Recommendation letters
-Three reference letters to **czsw@zufe.edu.cn**. Tracked in `application/recommendation_letters_to_send.xlsx` / `.pdf` (**To send**). Subject: `Recommendation Letters for Ke Cheng HSU — Assistant / Associate / Full Professor`.
+Three reference letters to **czsw@zufe.edu.cn**. Tracked in `application/recommendation_letters_to_send.xlsx` / `.pdf` (**To send**). Subject: `Recommendation Letters for Ke Cheng HSU — Assistant Professor`.

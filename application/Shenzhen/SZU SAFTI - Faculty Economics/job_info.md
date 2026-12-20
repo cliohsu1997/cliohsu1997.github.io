@@ -3,11 +3,13 @@
 Chinese name: 深圳大学深圳南特金融科技学院. Older English name: Shenzhen Audencia Business School (SABS). Distinct from `Shenzhen/SZU College of Economics - Hundred Talents Program/`.
 
 ## Position
-Faculty in economics, finance, fintech, and related fields. Two tracks, one rank only:
-- Hundred Talents Program: Assistant / Associate / Full Professor
-- Regular full-time faculty: Assistant / Associate / Full Professor
+**Assistant Professor** in economics, finance, fintech, and related fields.
 
-The 21 December 2026 follow-up email asks the applicant to confirm Hundred Talents or regular faculty, and one rank.
+Two tracks remain, and the college asks for one track only:
+- Hundred Talents Program Assistant Professor
+- Regular full-time Assistant Professor
+
+The 21 December 2026 follow-up email asks the applicant to confirm Hundred Talents or regular faculty, and one rank. Rank is **Assistant Professor**. The track is still to confirm.
 
 ## Location
 Shenzhen University Huixing Building, No. 3688 Nanhai Avenue, Nanshan District, Shenzhen, China
@@ -22,7 +24,7 @@ The follow-up asks for a reply and supplementary materials by email to **Ms. Wan
 
 The public notice also asks applicants to submit on the SZU talent platform [http://zp.szu.edu.cn](http://zp.szu.edu.cn) under Full-time Faculty Recruitment or Hundred Talents Program Faculty Recruitment.
 
-The original cover letter named the College of Economics. The follow-up asks for a new cover letter addressed to Shenzhen Audencia Financial Technology Institute, stating one position type and one rank.
+The original cover letter named the College of Economics. The follow-up asks for a new cover letter addressed to Shenzhen Audencia Financial Technology Institute, stating Assistant Professor and one track.
 
 ## Link / email
 - Follow-up email: [sabs.hr@szu.edu.cn](mailto:sabs.hr@szu.edu.cn) (Ms. Wang; 0755-26531301)
@@ -46,8 +48,8 @@ Compensation on the official notice (RMB): Hundred Talents assistant from 610k/y
 
 ## Applicant materials
 Follow-up email, due 23 December 2026 at noon:
-- Reply confirming Hundred Talents or regular faculty, and one rank
-- New cover letter naming Shenzhen Audencia Financial Technology Institute and one rank
+- Reply confirming Hundred Talents or regular faculty, at Assistant Professor rank
+- New cover letter naming Shenzhen Audencia Financial Technology Institute and Assistant Professor
 - Two further representative papers (the college already has 1; 3 papers in total)
 - Three recommendation letters
 
@@ -56,7 +58,7 @@ Public notice also lists: English CV, teaching evaluations, and other supporting
 The original application email has been received. Supplementary materials are still outstanding. Status is **In progress**.
 
 ## Recommendation letters
-Three letters to **sabs.hr@szu.edu.cn**. Writers may email them directly, or the applicant may submit them with the package. Tracked in `application/recommendation_letters_to_send.xlsx` / `.pdf` (**To send**). Subject: `Recommendation Letters for Ke Cheng HSU — Faculty Position`.
+Three letters to **sabs.hr@szu.edu.cn**. Writers may email them directly, or the applicant may submit them with the package. Tracked in `application/recommendation_letters_to_send.xlsx` / `.pdf` (**To send**). Subject: `Recommendation Letters for Ke Cheng HSU — Assistant Professor`.
 
 ## Status
 In progress.
