@@ -1,7 +1,7 @@
 # Zhejiang University of Finance and Economics (ZUFE) — School of Public Finance and Taxation
 
 ## Position
-Assistant / Associate / Full Professor (tenure-track; several openings)
+The posting is open rank: Assistant / Associate / Full Professor (tenure-track; several openings). Applying as **Assistant Professor**.
 
 ## Location
 Hangzhou, Zhejiang, China
