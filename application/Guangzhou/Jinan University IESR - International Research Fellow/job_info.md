@@ -42,4 +42,4 @@ See `Application_Email.md`.
 **Three** letters, emailed to **iesr_job@126.com**. Referees: Pak Hung Au, Kohei Kawaguchi, and Kei Kawai. Subject in the Excel file: `Recommendation Letters for Ke Cheng HSU — International Research Fellow`. Status in `application/recommendation_letters_to_send.xlsx` / `.pdf`: **To send**.
 
 ## Status
-To apply. The package is assembled. The three letters are queued for Crystal.
+Complete. The three letters remain queued for Crystal (`To send` on `recommendation_letters_to_send`).

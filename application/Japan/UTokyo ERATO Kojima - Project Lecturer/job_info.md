@@ -34,4 +34,4 @@ The posting does not ask for letters. No row on `recommendation_letters_to_send`
 
 ## Status
 
-To apply. All four required document items (five PDFs total) are ready in `Application_Package_HSU_Ke_Cheng_UTokyo_ERATO/` for upload on the Google Form.
+Complete.

@@ -48,4 +48,4 @@ Official minimum is cover letter + CV (with three referee contacts). JMP / paper
 **Not** requested as separate emailed letters. The CV must list three referees’ contact information. **No** `recommendation_letters_to_send` row.
 
 ## Status
-To apply.
+Complete.

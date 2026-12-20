@@ -43,3 +43,6 @@ Prior College of Economics Hundred Talents EJM cycles required **three** letters
 
 ## Fit notes
 JM target is **Assistant Professor** (or the college-level postdoc track if top-tier pubs are not yet in hand). Age and publication bar are the binding constraints relative to a standard China tenure-track JOE post.
+
+## Status
+Complete.

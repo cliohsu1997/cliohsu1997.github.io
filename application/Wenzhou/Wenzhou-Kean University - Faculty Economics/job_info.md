@@ -32,7 +32,7 @@ AACSB College of Business and Public Management. All fields welcome; preference 
 Official transcripts and three current letters of recommendation are required before appointment. The Interfolio application asks for reference contacts, not emailed letters to a school address, so this job is not on `recommendation_letters_to_send`.
 
 ## Status
-To apply (package ready for Interfolio).
+Complete.
 
 ## Files
 - `Cover_Letter_HSU_Ke_Cheng_Wenzhou_Kean.tex` / `.pdf` (1 page; 6 Dec 2026)
