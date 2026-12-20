@@ -1,7 +1,7 @@
 # Fu Jen Catholic University (FJU) — Department of Economics
 
 ## Position
-Assistant Professor or above (助理教授級(含)以上), full-time (專任) or project-based (專案) teaching staff. One opening.
+The posting is Assistant Professor or above (助理教授級(含)以上), full-time (專任) or project-based (專案) teaching staff. One opening. Applying as **Assistant Professor**.
 
 ## Location
 Xinzhuang, New Taipei City, Taiwan
