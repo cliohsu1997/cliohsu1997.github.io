@@ -47,4 +47,7 @@ Files in `Application_Package_HSU_Ke_Cheng_NSYSU/`:
 - `Expected_Graduation_Confirmation.pdf`
 
 ## Recommendation letters
-Three letters of recommendation, emailed by Crystal on behalf of Pak Hung Au, Kohei Kawaguchi, and Kei Kawai. Tracked in `application/recommendation_letters_to_send.xlsx` / `.pdf` as **To send**.
+Three letters of recommendation, emailed by Crystal on behalf of Pak Hung Au, Kohei Kawaguchi, and Kei Kawai. Tracked in `application/recommendation_letters_to_send.xlsx` / `.pdf` as **Sent**.
+
+## Status
+Complete. Recommendation letters are **Sent**.

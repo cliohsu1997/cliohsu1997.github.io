@@ -34,3 +34,6 @@ Not required at application. Only recommenders’ contact info. Do **not** add a
 ## Fit notes
 
 Digital / AI-economy theme is adjacent to empirical IO and e-commerce platform work (JMP on return policy; unsold stock / price commitment). Chinese writing requirement is explicit. Ph.D. timing: expected 2027 — confirm eligibility with PI if “within past three years” is read strictly at start date.
+
+## Status
+Complete.

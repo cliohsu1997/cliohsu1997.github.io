@@ -39,3 +39,6 @@ The three reference-letter PDFs are not in the package. The applicant uploads th
 
 ## Recommendation letters
 Three reference letters, submitted by the applicant on the careers portal. Writers do not email the school, so this job is not on `recommendation_letters_to_send`.
+
+## Status
+Will not apply.

@@ -33,6 +33,9 @@ Project theme: how Chinese firms **build and rebuild their value networks** unde
 
 Not required at application. Only recommenders’ contact info. Do **not** add a row to `recommendation_letters_to_send` unless the team later asks for letters.
 
+## Status
+Will not apply.
+
 ## Fit notes
 
 Strategy / networks / Chinese firms value-network agenda is a weaker match to empirical IO / e-commerce structural work than the Zhang Yiming platform postdoc. Python + econometrics + large data still transfer. Representative paper must be first/corresponding-author English work.

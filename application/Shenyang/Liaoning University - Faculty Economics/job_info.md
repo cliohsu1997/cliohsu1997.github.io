@@ -37,3 +37,6 @@ Files in `Application_Package_HSU_Ke_Cheng_Liaoning/`:
 
 ## Recommendation letters
 Three letters of recommendation via **JOE**. Not email-to-school for the standard path — not added to the email-only `recommendation_letters_to_send` tracker.
+
+## Status
+Complete. Submitted on JOE.
