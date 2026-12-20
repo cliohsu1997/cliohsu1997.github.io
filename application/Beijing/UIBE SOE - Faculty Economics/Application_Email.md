@@ -2,7 +2,7 @@
 
 **To:** soe@uibe.edu.cn  
 **Deadline:** 2026-12-24  
-**Subject:** Ke Cheng HSU — Assistant Professor — School of Economics  
+**Subject:** Ke Cheng Hsu — Assistant Professor — School of Economics  
 **Attach:** files in `Application_Package_HSU_Ke_Cheng_UIBE_SOE/` (or the zip)
 
 Crystal (secretary, Department of Economics, HKUST) will email three recommendation letters from Pak Hung Au, Kohei Kawaguchi, and Kei Kawai to the same address.
@@ -11,14 +11,14 @@ Crystal (secretary, Department of Economics, HKUST) will email three recommendat
 
 Dear Members of the Search Committee,
 
-I am Ke-cheng (Clio) Hsu, a Ph.D. candidate in Economics at the Hong Kong University of Science and Technology. Please find attached my application for an Assistant Professor position in the School of Economics. My fields are Empirical Industrial Organization and Digital Economics.
+I am Ke Cheng Hsu (Clio), a Ph.D. candidate in Economics at the Hong Kong University of Science and Technology. Please find attached my application for an Assistant Professor position in the School of Economics. My fields are Empirical Industrial Organization and Digital Economics.
 
 The package includes my cover letter, CV, job market paper, a second research paper, and teaching evaluations. Crystal, the secretary of the Department of Economics at HKUST, will send three letters of reference from Pak Hung Au, Kohei Kawaguchi, and Kei Kawai to this address on their behalf.
 
 Thank you for your consideration.
 
 Best regards,  
-Ke-cheng (Clio) Hsu  
+Ke Cheng Hsu (Clio)  
 Ph.D. Candidate, Department of Economics  
 Hong Kong University of Science and Technology  
 Email: khsu@connect.ust.hk  

@@ -29,7 +29,7 @@ School of Economics tenure-track / tenured appointments for the 2027 academic ye
 - Three letters of recommendation (writers email to soe@uibe.edu.cn)
 
 ## Recommendation letters
-Three letters by **email** to [soe@uibe.edu.cn](mailto:soe@uibe.edu.cn). Tracked in `recommendation_letters_to_send` (Pending). Subject: `Recommendation Letters for Ke Cheng HSU — Assistant Professor`.
+Three letters by **email** to [soe@uibe.edu.cn](mailto:soe@uibe.edu.cn). Tracked in `recommendation_letters_to_send` (**To send**). Subject: `Recommendation Letters for Ke Cheng HSU — Assistant Professor`.
 
 ## Files
 - `Cover_Letter_HSU_Ke_Cheng_UIBE_SOE.tex` / `.pdf`
