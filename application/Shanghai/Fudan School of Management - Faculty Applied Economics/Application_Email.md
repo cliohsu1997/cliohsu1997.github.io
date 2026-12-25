@@ -13,7 +13,7 @@ Please find attached:
 1. Cover letter
 2. Curriculum vitae
 3. Job market paper: “Designing Return Policy in E-Commerce: A Trade-off between Purchase and Return Efficiency”
-4. Working paper: “Product Design with Heterogeneous Search Costs” (with Pak Hung Au)
+4. Working paper: “Search for Niches or Generics? Product Designs with Heterogeneous Search Costs” (with Pak Hung Au)
 5. Teaching evaluations
 
 Crystal, the secretary of the Department of Economics at HKUST, will send the three recommendation letters on behalf of Pak Hung Au, Kohei Kawaguchi, and Kei Kawai to this address.

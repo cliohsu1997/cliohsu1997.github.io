@@ -19,7 +19,7 @@ Please find attached:
 1. Curriculum vitae
 2. Identification document (Mainland Travel Permit for Taiwan Residents)
 3. List of academic achievements
-4. Two papers: my job market paper, and “Product Design with Heterogeneous Search Costs” (with Pak Hung Au)
+4. Two papers: my job market paper, and “Search for Niches or Generics? Product Designs with Heterogeneous Search Costs” (with Pak Hung Au)
 5. Essay on long-term career goals and my research plan for the postdoctoral period
 6. Academic Integrity Statement
 

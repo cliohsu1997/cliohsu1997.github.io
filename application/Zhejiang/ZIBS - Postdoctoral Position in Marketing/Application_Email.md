@@ -20,7 +20,7 @@ Please find attached a zip with:
 3. Research statement
 4. Teaching statement
 5. Job market paper
-6. Working paper, “Product Design with Heterogeneous Search Costs”
+6. Working paper, “Search for Niches or Generics? Product Designs with Heterogeneous Search Costs”
 7. Identification documents (travel permit and passport)
 8. Expected-graduation confirmation
 

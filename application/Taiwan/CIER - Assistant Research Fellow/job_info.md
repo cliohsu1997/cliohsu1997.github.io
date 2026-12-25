@@ -19,7 +19,7 @@ Email items 1–4 to **fangru@cier.edu.tw**. See `Application_Email.md`.
 2. Statement of research interests and future plans.
 3. Because the diploma is not ready: advisor’s expected-graduation letter (on or before 30 June 2027) and the unofficial Ph.D. transcript. The official transcript is not ready. The email says the graduation date is firm and that the diploma and official transcript will follow when issued.
 4. List of works.
-5. Representative research work: the job market paper and the working paper “Product Design with Heterogeneous Search Costs” (posting allows one or two).
+5. Representative research work: the job market paper and the working paper “Search for Niches or Generics? Product Designs with Heterogeneous Search Costs” (posting allows one or two).
 6. Three recommendation letters, sent by the writers directly to fangru@cier.edu.tw. Writers: Pak Hung Au, Kohei Kawaguchi, and Kei Kawai.
 
 Foreign degrees must be authenticated by an overseas mission before reporting for duty. Not required with the application.

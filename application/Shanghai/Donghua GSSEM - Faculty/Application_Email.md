@@ -18,7 +18,7 @@ Please find attached:
 1. Cover letter
 2. Curriculum vitae
 3. Job market paper: “Designing Return Policy in E-Commerce: A Trade-off between Purchase and Return Efficiency”
-4. Working paper: “Product Design with Heterogeneous Search Costs” (with Pak Hung Au)
+4. Working paper: “Search for Niches or Generics? Product Designs with Heterogeneous Search Costs” (with Pak Hung Au)
 5. Research statement (including future research agenda)
 6. Academic CVs of my two supervisors, Pak Hung Au and Kohei Kawaguchi
 

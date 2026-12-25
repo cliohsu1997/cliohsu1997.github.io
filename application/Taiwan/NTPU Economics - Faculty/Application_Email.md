@@ -13,7 +13,7 @@ Dear Members of the Search Committee,
 
 I am writing to apply for a faculty position at the Assistant Professor level or above in the Department of Economics at National Taipei University. I am a Ph.D. candidate in Economics at the Hong Kong University of Science and Technology. I expect to graduate in June 2027. My fields are Empirical Industrial Organization and Digital Economics.
 
-Please find attached my cover letter, CV, job market paper, working paper “Product Design with Heterogeneous Search Costs,” unofficial transcript, expected-graduation confirmation, teaching evaluations, and the two required faculty forms (Application Form for New Faculty Members and List of Publications for New Recruitment). The official transcript is not yet available; I will provide it when issued.
+Please find attached my cover letter, CV, job market paper, working paper “Search for Niches or Generics? Product Designs with Heterogeneous Search Costs,” unofficial transcript, expected-graduation confirmation, teaching evaluations, and the two required faculty forms (Application Form for New Faculty Members and List of Publications for New Recruitment). The official transcript is not yet available; I will provide it when issued.
 
 Crystal, the secretary of the Department of Economics at HKUST, will send three recommendation letters on behalf of Pak Hung Au, Kohei Kawaguchi, and Kei Kawai to econ_job@mail.ntpu.edu.tw.
 

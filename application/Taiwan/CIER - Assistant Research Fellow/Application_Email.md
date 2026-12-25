@@ -17,7 +17,7 @@ Crystal（港科大經濟系秘書）將代 Pak Hung Au、Kohei Kawaguchi、Kei 
 
 我是香港科技大學經濟學系博士候選人許可證（Ke Cheng HSU），謹此應徵貴院助研究員一職。我的研究領域為實證產業組織與數位經濟，預計於 2027 年 6 月 30 日（含）前完成博士學位，並可於到職前取得學位證書。
 
-關於應徵資料的語言說明如下：履歷表與研究興趣及未來研究計畫已翻譯為中文，並採中英對照合併於同一 PDF（英文在前、中文在後）。著作目錄、代表作（博士求職論文 “Designing Return Policy in E-Commerce: A Trade-off between Purchase and Return Efficiency”，以及工作論文 “Product Design with Heterogeneous Search Costs”）、指導教授預期畢業證明，以及博士班成績單（非正式）則為英文撰寫；若貴院需要中文摘要或進一步說明，我很樂意補寄。
+關於應徵資料的語言說明如下：履歷表與研究興趣及未來研究計畫已翻譯為中文，並採中英對照合併於同一 PDF（英文在前、中文在後）。著作目錄、代表作（博士求職論文 “Designing Return Policy in E-Commerce: A Trade-off between Purchase and Return Efficiency”，以及工作論文 “Search for Niches or Generics? Product Designs with Heterogeneous Search Costs”）、指導教授預期畢業證明，以及博士班成績單（非正式）則為英文撰寫；若貴院需要中文摘要或進一步說明，我很樂意補寄。
 
 因學位證書與正式成績單尚未核發，預期畢業日期已確定。茲附上指導教授確認函（預計於 2027 年 6 月 30 日含以前完成博士學位）及非正式成績單供審查；證書與正式成績單核發後將立即補交。國外學歷可於錄取後、報到前完成駐外單位驗證。
 
